@@ -1,0 +1,26 @@
+{"event": "start", "agent": null, "t_s": 0.0003452700002526399, "reserved": 0, "residents": 0, "running": 0, "policy": "native-fifo"}
+{"event": "arrival", "agent": 0, "t_s": 0.0005934420005360153, "reserved": 0, "residents": 0, "running": 0}
+{"event": "admit", "agent": 0, "t_s": 0.0006307759995252127, "reserved": 0, "residents": 0, "running": 0}
+{"event": "arrival", "agent": 1, "t_s": 0.5585081280005397, "reserved": 0, "residents": 0, "running": 0}
+{"event": "admit", "agent": 1, "t_s": 0.5585980020005081, "reserved": 0, "residents": 0, "running": 0}
+{"event": "arrival", "agent": 2, "t_s": 3.7577151770001365, "reserved": 0, "residents": 0, "running": 0}
+{"event": "admit", "agent": 2, "t_s": 3.7577945800003363, "reserved": 0, "residents": 0, "running": 0}
+{"event": "arrival", "agent": 3, "t_s": 5.914890108000691, "reserved": 0, "residents": 0, "running": 0}
+{"event": "admit", "agent": 3, "t_s": 5.939761486999487, "reserved": 0, "residents": 0, "running": 0}
+{"event": "arrival", "agent": 4, "t_s": 6.458642199999304, "reserved": 0, "residents": 0, "running": 0}
+{"event": "admit", "agent": 4, "t_s": 6.458708988999206, "reserved": 0, "residents": 0, "running": 0}
+{"event": "arrival", "agent": 5, "t_s": 8.091138649999266, "reserved": 0, "residents": 0, "running": 0}
+{"event": "admit", "agent": 5, "t_s": 8.09122023999953, "reserved": 0, "residents": 0, "running": 0}
+{"event": "finish", "agent": 0, "t_s": 12.439956242000335, "reserved": 0, "residents": 0, "running": 0, "status": "FAILED"}
+{"event": "finish", "agent": 1, "t_s": 12.440349552000043, "reserved": 0, "residents": 0, "running": 0, "status": "FAILED"}
+{"event": "finish", "agent": 2, "t_s": 12.441307891000179, "reserved": 0, "residents": 0, "running": 0, "status": "FAILED"}
+{"event": "finish", "agent": 3, "t_s": 12.441530985999634, "reserved": 0, "residents": 0, "running": 0, "status": "FAILED"}
+{"event": "finish", "agent": 4, "t_s": 12.441863853999166, "reserved": 0, "residents": 0, "running": 0, "status": "FAILED"}
+{"event": "finish", "agent": 5, "t_s": 12.442896717999247, "reserved": 0, "residents": 0, "running": 0, "status": "FAILED"}
+{"event": "arrival", "agent": 6, "t_s": 12.574168236000332, "reserved": 0, "residents": 0, "running": 0}
+{"event": "arrival", "agent": 7, "t_s": 18.012844049000705, "reserved": 0, "residents": 0, "running": 0}
+{"event": "arrival", "agent": 8, "t_s": 21.654531898999267, "reserved": 0, "residents": 0, "running": 0}
+{"event": "arrival", "agent": 9, "t_s": 23.116311362999113, "reserved": 0, "residents": 0, "running": 0}
+{"event": "arrival", "agent": 10, "t_s": 23.792282018999686, "reserved": 0, "residents": 0, "running": 0}
+{"event": "arrival", "agent": 11, "t_s": 33.35018909899918, "reserved": 0, "residents": 0, "running": 0}
+{"event": "end", "agent": null, "t_s": 33.35033745600049, "reserved": 0, "residents": 0, "running": 0, "abort_reason": "Ambiguous native request: server_error"}

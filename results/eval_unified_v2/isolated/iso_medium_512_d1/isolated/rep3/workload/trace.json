@@ -1,0 +1,14 @@
+[
+  {
+    "agent": 0,
+    "kind": "medium",
+    "arrival_s": 0.0,
+    "lengths": [
+      4096,
+      4608,
+      5120
+    ],
+    "predict": 512,
+    "tool_delay": 1
+  }
+]

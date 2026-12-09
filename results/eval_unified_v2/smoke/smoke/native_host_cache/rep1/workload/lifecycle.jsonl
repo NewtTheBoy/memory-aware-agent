@@ -1,0 +1,14 @@
+{"event": "start", "agent": null, "t_s": 0.00046070600001257844, "reserved": 0, "residents": 0, "running": 0, "policy": "native-fifo"}
+{"event": "arrival", "agent": 0, "t_s": 0.0008019730003070435, "reserved": 0, "residents": 0, "running": 0}
+{"event": "admit", "agent": 0, "t_s": 0.0008519599996361649, "reserved": 0, "residents": 0, "running": 0}
+{"event": "arrival", "agent": 1, "t_s": 1.094917366000118, "reserved": 0, "residents": 0, "running": 0}
+{"event": "admit", "agent": 1, "t_s": 1.0950472710001122, "reserved": 0, "residents": 0, "running": 0}
+{"event": "finish", "agent": 1, "t_s": 6.659575933999804, "reserved": 0, "residents": 0, "running": 0, "status": "COMPLETED"}
+{"event": "arrival", "agent": 2, "t_s": 8.564064086999679, "reserved": 0, "residents": 0, "running": 0}
+{"event": "admit", "agent": 2, "t_s": 8.564196158999948, "reserved": 0, "residents": 0, "running": 0}
+{"event": "arrival", "agent": 3, "t_s": 10.465436127999965, "reserved": 0, "residents": 0, "running": 0}
+{"event": "admit", "agent": 3, "t_s": 10.46551579700008, "reserved": 0, "residents": 0, "running": 0}
+{"event": "finish", "agent": 2, "t_s": 19.74872574500023, "reserved": 0, "residents": 0, "running": 0, "status": "COMPLETED"}
+{"event": "finish", "agent": 3, "t_s": 19.74956066699997, "reserved": 0, "residents": 0, "running": 0, "status": "COMPLETED"}
+{"event": "finish", "agent": 0, "t_s": 29.35659515899988, "reserved": 0, "residents": 0, "running": 0, "status": "COMPLETED"}
+{"event": "end", "agent": null, "t_s": 29.356696304999787, "reserved": 0, "residents": 0, "running": 0, "abort_reason": null}

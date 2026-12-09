@@ -1,0 +1,10 @@
+{
+  "rate_scale": 0.14158051080466805,
+  "low": 0.03539512770116701,
+  "medium": 0.11326440864373444,
+  "high": 0.21237076620700207,
+  "dev_agents": 12,
+  "test_agents": 12,
+  "source_sha256": "fbfe8f453bd44562bd2055f2eff433b430c86ceaff6f9013c99fa6afd5b3fda5",
+  "notes": "Rate bands based on mixed-burst calibration, not per-workload saturation estimates. T2/T3/T5 matched content by design."
+}

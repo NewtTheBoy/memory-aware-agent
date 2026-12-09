@@ -1,0 +1,13 @@
+agent,kind,status,steps_completed,arrival_t_s,admitted_t_s,finish_t_s,latency_s,admission_wait_s,execution_s,tool_wait_s,suspensions,resumes,suspended_s,peak_reserved,final_slot,final_reserved,checkpoint,failure
+0,short,failed,1,0.0,0.0005620279989670962,27.871317694000027,27.871317694000027,0.0005620279989670962,27.87075566600106,1.0,0,0,0.0,0,,0,,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}"
+1,long,completed,3,1.0453898093465257,1.0469914549994428,9.318737409999812,8.273347600653286,0.0016016456529170942,8.27174595500037,2.0,0,0,0.0,0,,0,,
+2,medium,failed,0,7.042688825475171,7.043256159999146,27.872345423000297,20.829656597525126,0.0005673345239749494,20.82908926300115,0.0,0,0,0.0,0,,0,,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}"
+3,medium,failed,2,11.085798852610106,11.086442732999785,27.872965057998954,16.78716620538885,0.000643880389679552,16.78652232499917,2.0,0,0,0.0,0,,0,,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}"
+4,long,failed,0,12.106711874679513,12.109772443998736,27.87315080499866,15.766438930319145,0.0030605693192224948,15.763378360999923,0.0,0,0,0.0,0,,0,,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}"
+5,long,failed,2,15.168914562313724,15.173158171999603,27.873665545999756,12.704750983686033,0.004243609685879335,12.700507374000154,2.0,0,0,0.0,0,,0,,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}"
+6,short,failed,1,23.57458998685591,23.576021974999094,27.87424911099879,4.299659124142881,0.0014319881431852366,4.298227135999696,1.0,0,0,0.0,0,,0,,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}"
+7,short,aborted,0,33.76255621307977,,33.76808280899968,0.005526595919910449,,,0.0,0,0,0.0,0,,0,,Ambiguous native request: server_error
+8,medium,aborted,0,40.593849211113934,,40.60025283699906,0.00640362588512744,,,0.0,0,0,0.0,0,,0,,Ambiguous native request: server_error
+9,long,aborted,0,43.33846738683565,,43.34228049000012,0.0038131031644681457,,,0.0,0,0,0.0,0,,0,,Ambiguous native request: server_error
+10,medium,aborted,0,44.60814212213088,,44.609892043999935,0.0017499218690559815,,,0.0,0,0,0.0,0,,0,,Ambiguous native request: server_error
+11,short,aborted,0,62.512127000891326,,62.53048153599957,0.018354535108244363,,,0.0,0,0,0.0,0,,0,,Ambiguous native request: server_error

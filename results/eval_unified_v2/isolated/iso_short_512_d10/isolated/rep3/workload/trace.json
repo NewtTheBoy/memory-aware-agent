@@ -1,0 +1,14 @@
+[
+  {
+    "agent": 0,
+    "kind": "short",
+    "arrival_s": 0.0,
+    "lengths": [
+      2048,
+      2560,
+      3072
+    ],
+    "predict": 512,
+    "tool_delay": 10
+  }
+]

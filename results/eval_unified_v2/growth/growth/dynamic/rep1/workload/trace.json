@@ -1,0 +1,98 @@
+[
+  {
+    "agent": 0,
+    "kind": "growth",
+    "arrival_s": 0.0,
+    "lengths": [
+      3712,
+      6144,
+      7168
+    ],
+    "predict": 64,
+    "tool_delay": 1
+  },
+  {
+    "agent": 1,
+    "kind": "growth",
+    "arrival_s": 0.0,
+    "lengths": [
+      3712,
+      6144,
+      7168
+    ],
+    "predict": 64,
+    "tool_delay": 1
+  },
+  {
+    "agent": 2,
+    "kind": "growth",
+    "arrival_s": 0.0,
+    "lengths": [
+      3712,
+      6144,
+      7168
+    ],
+    "predict": 64,
+    "tool_delay": 1
+  },
+  {
+    "agent": 3,
+    "kind": "growth",
+    "arrival_s": 0.0,
+    "lengths": [
+      3712,
+      6144,
+      7168
+    ],
+    "predict": 64,
+    "tool_delay": 1
+  },
+  {
+    "agent": 4,
+    "kind": "growth",
+    "arrival_s": 0.0,
+    "lengths": [
+      3712,
+      6144,
+      7168
+    ],
+    "predict": 64,
+    "tool_delay": 1
+  },
+  {
+    "agent": 5,
+    "kind": "growth",
+    "arrival_s": 0.0,
+    "lengths": [
+      3712,
+      6144,
+      7168
+    ],
+    "predict": 64,
+    "tool_delay": 1
+  },
+  {
+    "agent": 6,
+    "kind": "growth",
+    "arrival_s": 0.0,
+    "lengths": [
+      3712,
+      6144,
+      7168
+    ],
+    "predict": 64,
+    "tool_delay": 1
+  },
+  {
+    "agent": 7,
+    "kind": "growth",
+    "arrival_s": 0.0,
+    "lengths": [
+      3712,
+      6144,
+      7168
+    ],
+    "predict": 64,
+    "tool_delay": 1
+  }
+]

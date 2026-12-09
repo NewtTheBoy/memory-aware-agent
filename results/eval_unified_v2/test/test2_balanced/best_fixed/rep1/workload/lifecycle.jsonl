@@ -1,0 +1,338 @@
+{"event": "start", "agent": null, "t_s": 0.0003857460014842218, "reserved": 0, "residents": 0, "running": 0, "budget": 32768, "policy": "fixed", "active_limit": 3}
+{"event": "arrival", "agent": 0, "t_s": 0.0007257890010805568, "reserved": 0, "residents": 0, "running": 0, "arrival_s": 0.0, "demand": 2560}
+{"event": "reservation", "agent": 0, "t_s": 0.0007751880002615508, "reserved": 2560, "residents": 1, "running": 0, "old": 0, "new": 2560, "delta": 2560, "slot": 0}
+{"event": "state", "agent": 0, "t_s": 0.000792205000834656, "reserved": 2560, "residents": 1, "running": 0, "old": "QUEUED", "new": "READY", "slot": 0}
+{"event": "admit", "agent": 0, "t_s": 0.0008002380000107223, "reserved": 2560, "residents": 1, "running": 0, "slot": 0, "demand": 2560, "target": 2560}
+{"event": "state", "agent": 0, "t_s": 0.0008088820013654185, "reserved": 2560, "residents": 1, "running": 0, "old": "READY", "new": "RUNNING", "slot": 0}
+{"event": "dispatch", "agent": 0, "t_s": 0.0008327000014105579, "reserved": 2560, "residents": 1, "running": 1, "slot": 0, "step": 1, "input_tokens": 2048, "max_generation": 512, "demand": 2560, "agent_reservation": 2560}
+{"event": "arrival", "agent": 1, "t_s": 1.0472402830000647, "reserved": 2560, "residents": 1, "running": 1, "arrival_s": 1.0453898093465257, "demand": 8256}
+{"event": "reservation", "agent": 1, "t_s": 1.0473682490010106, "reserved": 10816, "residents": 2, "running": 1, "old": 0, "new": 8256, "delta": 8256, "slot": 1}
+{"event": "state", "agent": 1, "t_s": 1.047412070000064, "reserved": 10816, "residents": 2, "running": 1, "old": "QUEUED", "new": "READY", "slot": 1}
+{"event": "admit", "agent": 1, "t_s": 1.0474221360000229, "reserved": 10816, "residents": 2, "running": 1, "slot": 1, "demand": 8256, "target": 8256}
+{"event": "state", "agent": 1, "t_s": 1.047430129001441, "reserved": 10816, "residents": 2, "running": 1, "old": "READY", "new": "RUNNING", "slot": 1}
+{"event": "dispatch", "agent": 1, "t_s": 1.0474498010007665, "reserved": 10816, "residents": 2, "running": 2, "slot": 1, "step": 1, "input_tokens": 8192, "max_generation": 64, "demand": 8256, "agent_reservation": 8256}
+{"event": "request_finish", "agent": 1, "t_s": 3.720275482000943, "reserved": 10816, "residents": 2, "running": 1, "slot": 1, "step": 1, "status": "ok"}
+{"event": "state", "agent": 1, "t_s": 3.720326577000378, "reserved": 10816, "residents": 2, "running": 1, "old": "RUNNING", "new": "WAITING_TOOL", "slot": 1}
+{"event": "tool_start", "agent": 1, "t_s": 3.720336063001014, "reserved": 10816, "residents": 2, "running": 1, "tool_ready_t_s": 4.720314837000842, "delay_s": 1}
+{"event": "state", "agent": 1, "t_s": 4.721652306001488, "reserved": 10816, "residents": 2, "running": 1, "old": "WAITING_TOOL", "new": "READY", "slot": 1}
+{"event": "tool_ready", "agent": 1, "t_s": 4.721700015999886, "reserved": 10816, "residents": 2, "running": 1, "step": 2, "demand": 9280}
+{"event": "reservation", "agent": 1, "t_s": 4.721748066000146, "reserved": 11840, "residents": 2, "running": 1, "old": 8256, "new": 9280, "delta": 1024, "slot": 1}
+{"event": "state", "agent": 1, "t_s": 4.721762951001438, "reserved": 11840, "residents": 2, "running": 1, "old": "READY", "new": "RUNNING", "slot": 1}
+{"event": "dispatch", "agent": 1, "t_s": 4.72178649000125, "reserved": 11840, "residents": 2, "running": 2, "slot": 1, "step": 2, "input_tokens": 9216, "max_generation": 64, "demand": 9280, "agent_reservation": 9280}
+{"event": "request_finish", "agent": 1, "t_s": 5.8141366859999835, "reserved": 11840, "residents": 2, "running": 1, "slot": 1, "step": 2, "status": "ok"}
+{"event": "state", "agent": 1, "t_s": 5.814187972000582, "reserved": 11840, "residents": 2, "running": 1, "old": "RUNNING", "new": "WAITING_TOOL", "slot": 1}
+{"event": "tool_start", "agent": 1, "t_s": 5.8141976990009425, "reserved": 11840, "residents": 2, "running": 1, "tool_ready_t_s": 6.8141769640005805, "delay_s": 1}
+{"event": "state", "agent": 1, "t_s": 6.815438139999969, "reserved": 11840, "residents": 2, "running": 1, "old": "WAITING_TOOL", "new": "READY", "slot": 1}
+{"event": "tool_ready", "agent": 1, "t_s": 6.815471149000587, "reserved": 11840, "residents": 2, "running": 1, "step": 3, "demand": 10304}
+{"event": "reservation", "agent": 1, "t_s": 6.815512832001332, "reserved": 12864, "residents": 2, "running": 1, "old": 9280, "new": 10304, "delta": 1024, "slot": 1}
+{"event": "state", "agent": 1, "t_s": 6.815523541001312, "reserved": 12864, "residents": 2, "running": 1, "old": "READY", "new": "RUNNING", "slot": 1}
+{"event": "dispatch", "agent": 1, "t_s": 6.815541079000468, "reserved": 12864, "residents": 2, "running": 2, "slot": 1, "step": 3, "input_tokens": 10240, "max_generation": 64, "demand": 10304, "agent_reservation": 10304}
+{"event": "arrival", "agent": 2, "t_s": 7.044334496000374, "reserved": 12864, "residents": 2, "running": 2, "arrival_s": 7.042688825475171, "demand": 4608}
+{"event": "reservation", "agent": 2, "t_s": 7.044497037000838, "reserved": 17472, "residents": 3, "running": 2, "old": 0, "new": 4608, "delta": 4608, "slot": 2}
+{"event": "state", "agent": 2, "t_s": 7.044532603000334, "reserved": 17472, "residents": 3, "running": 2, "old": "QUEUED", "new": "READY", "slot": 2}
+{"event": "admit", "agent": 2, "t_s": 7.044553269000971, "reserved": 17472, "residents": 3, "running": 2, "slot": 2, "demand": 4608, "target": 4608}
+{"event": "state", "agent": 2, "t_s": 7.044573533999937, "reserved": 17472, "residents": 3, "running": 2, "old": "READY", "new": "RUNNING", "slot": 2}
+{"event": "dispatch", "agent": 2, "t_s": 7.044600768000237, "reserved": 17472, "residents": 3, "running": 3, "slot": 2, "step": 1, "input_tokens": 4096, "max_generation": 512, "demand": 4608, "agent_reservation": 4608}
+{"event": "request_finish", "agent": 1, "t_s": 9.319609482001397, "reserved": 17472, "residents": 3, "running": 2, "slot": 1, "step": 3, "status": "ok"}
+{"event": "erase", "agent": 1, "t_s": 9.339645490001203, "reserved": 17472, "residents": 3, "running": 2, "slot": 1, "reason": "completed", "n_erased": 10303, "duration_ms": 19.95800400072767}
+{"event": "reservation", "agent": 1, "t_s": 9.339687235000383, "reserved": 7168, "residents": 2, "running": 2, "old": 10304, "new": 0, "delta": -10304, "slot": null}
+{"event": "release", "agent": 1, "t_s": 9.339698616000533, "reserved": 7168, "residents": 2, "running": 2, "slot": 1, "reason": "completed"}
+{"event": "state", "agent": 1, "t_s": 9.339726021000388, "reserved": 7168, "residents": 2, "running": 2, "old": "RUNNING", "new": "COMPLETED", "slot": null}
+{"event": "finish", "agent": 1, "t_s": 9.3397484420002, "reserved": 7168, "residents": 2, "running": 2, "status": "COMPLETED", "steps_completed": 3, "reason": null}
+{"event": "request_finish", "agent": 0, "t_s": 9.825624607001373, "reserved": 7168, "residents": 2, "running": 1, "slot": 0, "step": 1, "status": "ok"}
+{"event": "state", "agent": 0, "t_s": 9.825673261000702, "reserved": 7168, "residents": 2, "running": 1, "old": "RUNNING", "new": "WAITING_TOOL", "slot": 0}
+{"event": "tool_start", "agent": 0, "t_s": 9.82568307800102, "reserved": 7168, "residents": 2, "running": 1, "tool_ready_t_s": 10.825662662000468, "delay_s": 1}
+{"event": "state", "agent": 0, "t_s": 10.827338183000393, "reserved": 7168, "residents": 2, "running": 1, "old": "WAITING_TOOL", "new": "READY", "slot": 0}
+{"event": "tool_ready", "agent": 0, "t_s": 10.827410232001057, "reserved": 7168, "residents": 2, "running": 1, "step": 2, "demand": 3072}
+{"event": "reservation", "agent": 0, "t_s": 10.827488127000834, "reserved": 7680, "residents": 2, "running": 1, "old": 2560, "new": 3072, "delta": 512, "slot": 0}
+{"event": "state", "agent": 0, "t_s": 10.827513908001492, "reserved": 7680, "residents": 2, "running": 1, "old": "READY", "new": "RUNNING", "slot": 0}
+{"event": "dispatch", "agent": 0, "t_s": 10.827550429001349, "reserved": 7680, "residents": 2, "running": 2, "slot": 0, "step": 2, "input_tokens": 2560, "max_generation": 512, "demand": 3072, "agent_reservation": 3072}
+{"event": "arrival", "agent": 3, "t_s": 11.087378214000637, "reserved": 7680, "residents": 2, "running": 2, "arrival_s": 11.085798852610106, "demand": 4160}
+{"event": "reservation", "agent": 3, "t_s": 11.087508276001245, "reserved": 11840, "residents": 3, "running": 2, "old": 0, "new": 4160, "delta": 4160, "slot": 1}
+{"event": "state", "agent": 3, "t_s": 11.0875575200007, "reserved": 11840, "residents": 3, "running": 2, "old": "QUEUED", "new": "READY", "slot": 1}
+{"event": "admit", "agent": 3, "t_s": 11.087578684000619, "reserved": 11840, "residents": 3, "running": 2, "slot": 1, "demand": 4160, "target": 4160}
+{"event": "state", "agent": 3, "t_s": 11.08759865600041, "reserved": 11840, "residents": 3, "running": 2, "old": "READY", "new": "RUNNING", "slot": 1}
+{"event": "dispatch", "agent": 3, "t_s": 11.08763162500145, "reserved": 11840, "residents": 3, "running": 3, "slot": 1, "step": 1, "input_tokens": 4096, "max_generation": 64, "demand": 4160, "agent_reservation": 4160}
+{"event": "arrival", "agent": 4, "t_s": 12.10921621200032, "reserved": 11840, "residents": 3, "running": 3, "arrival_s": 12.106711874679513, "demand": 8704}
+{"event": "request_finish", "agent": 3, "t_s": 13.39334170300026, "reserved": 11840, "residents": 3, "running": 2, "slot": 1, "step": 1, "status": "ok"}
+{"event": "state", "agent": 3, "t_s": 13.39339914500124, "reserved": 11840, "residents": 3, "running": 2, "old": "RUNNING", "new": "WAITING_TOOL", "slot": 1}
+{"event": "tool_start", "agent": 3, "t_s": 13.393414959000438, "reserved": 11840, "residents": 3, "running": 2, "tool_ready_t_s": 14.393375164001554, "delay_s": 1}
+{"event": "state", "agent": 3, "t_s": 14.394745354000406, "reserved": 11840, "residents": 3, "running": 2, "old": "WAITING_TOOL", "new": "READY", "slot": 1}
+{"event": "tool_ready", "agent": 3, "t_s": 14.394801725000434, "reserved": 11840, "residents": 3, "running": 2, "step": 2, "demand": 4672}
+{"event": "reservation", "agent": 3, "t_s": 14.394867214001351, "reserved": 12352, "residents": 3, "running": 2, "old": 4160, "new": 4672, "delta": 512, "slot": 1}
+{"event": "state", "agent": 3, "t_s": 14.394887404001565, "reserved": 12352, "residents": 3, "running": 2, "old": "READY", "new": "RUNNING", "slot": 1}
+{"event": "dispatch", "agent": 3, "t_s": 14.394910740000341, "reserved": 12352, "residents": 3, "running": 3, "slot": 1, "step": 2, "input_tokens": 4608, "max_generation": 64, "demand": 4672, "agent_reservation": 4672}
+{"event": "arrival", "agent": 5, "t_s": 15.170207045001007, "reserved": 12352, "residents": 3, "running": 3, "arrival_s": 15.168914562313724, "demand": 8256}
+{"event": "request_finish", "agent": 3, "t_s": 15.575451774000612, "reserved": 12352, "residents": 3, "running": 2, "slot": 1, "step": 2, "status": "ok"}
+{"event": "state", "agent": 3, "t_s": 15.575507644000027, "reserved": 12352, "residents": 3, "running": 2, "old": "RUNNING", "new": "WAITING_TOOL", "slot": 1}
+{"event": "tool_start", "agent": 3, "t_s": 15.575517814000705, "reserved": 12352, "residents": 3, "running": 2, "tool_ready_t_s": 16.57549736400142, "delay_s": 1}
+{"event": "state", "agent": 3, "t_s": 16.57697256100073, "reserved": 12352, "residents": 3, "running": 2, "old": "WAITING_TOOL", "new": "READY", "slot": 1}
+{"event": "tool_ready", "agent": 3, "t_s": 16.577062430000296, "reserved": 12352, "residents": 3, "running": 2, "step": 3, "demand": 5184}
+{"event": "reservation", "agent": 3, "t_s": 16.577156957000625, "reserved": 12864, "residents": 3, "running": 2, "old": 4672, "new": 5184, "delta": 512, "slot": 1}
+{"event": "state", "agent": 3, "t_s": 16.57716887100105, "reserved": 12864, "residents": 3, "running": 2, "old": "READY", "new": "RUNNING", "slot": 1}
+{"event": "dispatch", "agent": 3, "t_s": 16.577190514000904, "reserved": 12864, "residents": 3, "running": 3, "slot": 1, "step": 3, "input_tokens": 5120, "max_generation": 64, "demand": 5184, "agent_reservation": 5184}
+{"event": "request_finish", "agent": 2, "t_s": 17.309632692000378, "reserved": 12864, "residents": 3, "running": 2, "slot": 2, "step": 1, "status": "ok"}
+{"event": "state", "agent": 2, "t_s": 17.30967739100015, "reserved": 12864, "residents": 3, "running": 2, "old": "RUNNING", "new": "WAITING_TOOL", "slot": 2}
+{"event": "tool_start", "agent": 2, "t_s": 17.309687812001357, "reserved": 12864, "residents": 3, "running": 2, "tool_ready_t_s": 18.30966694000017, "delay_s": 1}
+{"event": "request_finish", "agent": 3, "t_s": 17.705901438001092, "reserved": 12864, "residents": 3, "running": 1, "slot": 1, "step": 3, "status": "ok"}
+{"event": "erase", "agent": 3, "t_s": 17.720584762000726, "reserved": 12864, "residents": 3, "running": 1, "slot": 1, "reason": "completed", "n_erased": 5183, "duration_ms": 14.613043000281323}
+{"event": "reservation", "agent": 3, "t_s": 17.72062105400073, "reserved": 7680, "residents": 2, "running": 1, "old": 5184, "new": 0, "delta": -5184, "slot": null}
+{"event": "release", "agent": 3, "t_s": 17.72063217700088, "reserved": 7680, "residents": 2, "running": 1, "slot": 1, "reason": "completed"}
+{"event": "state", "agent": 3, "t_s": 17.720649300999867, "reserved": 7680, "residents": 2, "running": 1, "old": "RUNNING", "new": "COMPLETED", "slot": null}
+{"event": "finish", "agent": 3, "t_s": 17.720658158001243, "reserved": 7680, "residents": 2, "running": 1, "status": "COMPLETED", "steps_completed": 3, "reason": null}
+{"event": "reservation", "agent": 4, "t_s": 17.720721735000552, "reserved": 16384, "residents": 3, "running": 1, "old": 0, "new": 8704, "delta": 8704, "slot": 1}
+{"event": "state", "agent": 4, "t_s": 17.72073780700157, "reserved": 16384, "residents": 3, "running": 1, "old": "QUEUED", "new": "READY", "slot": 1}
+{"event": "admit", "agent": 4, "t_s": 17.720745051999984, "reserved": 16384, "residents": 3, "running": 1, "slot": 1, "demand": 8704, "target": 8704}
+{"event": "state", "agent": 4, "t_s": 17.720752086001085, "reserved": 16384, "residents": 3, "running": 1, "old": "READY", "new": "RUNNING", "slot": 1}
+{"event": "dispatch", "agent": 4, "t_s": 17.72076803800155, "reserved": 16384, "residents": 3, "running": 2, "slot": 1, "step": 1, "input_tokens": 8192, "max_generation": 512, "demand": 8704, "agent_reservation": 8704}
+{"event": "state", "agent": 2, "t_s": 18.310746056000426, "reserved": 16384, "residents": 3, "running": 2, "old": "WAITING_TOOL", "new": "READY", "slot": 2}
+{"event": "tool_ready", "agent": 2, "t_s": 18.310824603000583, "reserved": 16384, "residents": 3, "running": 2, "step": 2, "demand": 5120}
+{"event": "reservation", "agent": 2, "t_s": 18.310880615001224, "reserved": 16896, "residents": 3, "running": 2, "old": 4608, "new": 5120, "delta": 512, "slot": 2}
+{"event": "state", "agent": 2, "t_s": 18.310897759, "reserved": 16896, "residents": 3, "running": 2, "old": "READY", "new": "RUNNING", "slot": 2}
+{"event": "dispatch", "agent": 2, "t_s": 18.310920384001292, "reserved": 16896, "residents": 3, "running": 3, "slot": 2, "step": 2, "input_tokens": 4608, "max_generation": 512, "demand": 5120, "agent_reservation": 5120}
+{"event": "request_finish", "agent": 0, "t_s": 23.054353964000256, "reserved": 16896, "residents": 3, "running": 2, "slot": 0, "step": 2, "status": "ok"}
+{"event": "state", "agent": 0, "t_s": 23.05439826700058, "reserved": 16896, "residents": 3, "running": 2, "old": "RUNNING", "new": "WAITING_TOOL", "slot": 0}
+{"event": "tool_start", "agent": 0, "t_s": 23.05440868000005, "reserved": 16896, "residents": 3, "running": 2, "tool_ready_t_s": 24.05438998700083, "delay_s": 1}
+{"event": "arrival", "agent": 6, "t_s": 23.57622890700077, "reserved": 16896, "residents": 3, "running": 2, "arrival_s": 23.57458998685591, "demand": 2112}
+{"event": "state", "agent": 0, "t_s": 24.057005438000488, "reserved": 16896, "residents": 3, "running": 2, "old": "WAITING_TOOL", "new": "READY", "slot": 0}
+{"event": "tool_ready", "agent": 0, "t_s": 24.057041462001507, "reserved": 16896, "residents": 3, "running": 2, "step": 3, "demand": 3584}
+{"event": "reservation", "agent": 0, "t_s": 24.057084254000074, "reserved": 17408, "residents": 3, "running": 2, "old": 3072, "new": 3584, "delta": 512, "slot": 0}
+{"event": "state", "agent": 0, "t_s": 24.05709510700035, "reserved": 17408, "residents": 3, "running": 2, "old": "READY", "new": "RUNNING", "slot": 0}
+{"event": "dispatch", "agent": 0, "t_s": 24.0571137800016, "reserved": 17408, "residents": 3, "running": 3, "slot": 0, "step": 3, "input_tokens": 3072, "max_generation": 512, "demand": 3584, "agent_reservation": 3584}
+{"event": "request_finish", "agent": 4, "t_s": 28.877145686001313, "reserved": 17408, "residents": 3, "running": 2, "slot": 1, "step": 1, "status": "ok"}
+{"event": "state", "agent": 4, "t_s": 28.877506795000954, "reserved": 17408, "residents": 3, "running": 2, "old": "RUNNING", "new": "WAITING_TOOL", "slot": 1}
+{"event": "tool_start", "agent": 4, "t_s": 28.877552657000706, "reserved": 17408, "residents": 3, "running": 2, "tool_ready_t_s": 29.87748720200034, "delay_s": 1}
+{"event": "request_finish", "agent": 2, "t_s": 28.878340767001646, "reserved": 17408, "residents": 3, "running": 1, "slot": 2, "step": 2, "status": "ok"}
+{"event": "state", "agent": 2, "t_s": 28.87836584300021, "reserved": 17408, "residents": 3, "running": 1, "old": "RUNNING", "new": "WAITING_TOOL", "slot": 2}
+{"event": "tool_start", "agent": 2, "t_s": 28.878377468001418, "reserved": 17408, "residents": 3, "running": 1, "tool_ready_t_s": 29.878361082000993, "delay_s": 1}
+{"event": "state", "agent": 2, "t_s": 29.879799908001587, "reserved": 17408, "residents": 3, "running": 1, "old": "WAITING_TOOL", "new": "READY", "slot": 2}
+{"event": "tool_ready", "agent": 2, "t_s": 29.879841250000027, "reserved": 17408, "residents": 3, "running": 1, "step": 3, "demand": 5632}
+{"event": "state", "agent": 4, "t_s": 29.87988035700073, "reserved": 17408, "residents": 3, "running": 1, "old": "WAITING_TOOL", "new": "READY", "slot": 1}
+{"event": "tool_ready", "agent": 4, "t_s": 29.879899249001028, "reserved": 17408, "residents": 3, "running": 1, "step": 2, "demand": 9728}
+{"event": "reservation", "agent": 4, "t_s": 29.879947326000547, "reserved": 18432, "residents": 3, "running": 1, "old": 8704, "new": 9728, "delta": 1024, "slot": 1}
+{"event": "state", "agent": 4, "t_s": 29.879960615000527, "reserved": 18432, "residents": 3, "running": 1, "old": "READY", "new": "RUNNING", "slot": 1}
+{"event": "dispatch", "agent": 4, "t_s": 29.87998346600034, "reserved": 18432, "residents": 3, "running": 2, "slot": 1, "step": 2, "input_tokens": 9216, "max_generation": 512, "demand": 9728, "agent_reservation": 9728}
+{"event": "reservation", "agent": 2, "t_s": 29.88004408100096, "reserved": 18944, "residents": 3, "running": 2, "old": 5120, "new": 5632, "delta": 512, "slot": 2}
+{"event": "state", "agent": 2, "t_s": 29.880055477000496, "reserved": 18944, "residents": 3, "running": 2, "old": "READY", "new": "RUNNING", "slot": 2}
+{"event": "dispatch", "agent": 2, "t_s": 29.88006707200111, "reserved": 18944, "residents": 3, "running": 3, "slot": 2, "step": 3, "input_tokens": 5120, "max_generation": 512, "demand": 5632, "agent_reservation": 5632}
+{"event": "request_finish", "agent": 0, "t_s": 32.623409187001016, "reserved": 18944, "residents": 3, "running": 2, "slot": 0, "step": 3, "status": "ok"}
+{"event": "erase", "agent": 0, "t_s": 32.644717771001524, "reserved": 18944, "residents": 3, "running": 2, "slot": 0, "reason": "completed", "n_erased": 3583, "duration_ms": 21.243602999675204}
+{"event": "reservation", "agent": 0, "t_s": 32.64475333500013, "reserved": 15360, "residents": 2, "running": 2, "old": 3584, "new": 0, "delta": -3584, "slot": null}
+{"event": "release", "agent": 0, "t_s": 32.64476475900119, "reserved": 15360, "residents": 2, "running": 2, "slot": 0, "reason": "completed"}
+{"event": "state", "agent": 0, "t_s": 32.644784123000136, "reserved": 15360, "residents": 2, "running": 2, "old": "RUNNING", "new": "COMPLETED", "slot": null}
+{"event": "finish", "agent": 0, "t_s": 32.64479728000151, "reserved": 15360, "residents": 2, "running": 2, "status": "COMPLETED", "steps_completed": 3, "reason": null}
+{"event": "reservation", "agent": 5, "t_s": 32.644860708000124, "reserved": 23616, "residents": 3, "running": 2, "old": 0, "new": 8256, "delta": 8256, "slot": 0}
+{"event": "state", "agent": 5, "t_s": 32.64487200200165, "reserved": 23616, "residents": 3, "running": 2, "old": "QUEUED", "new": "READY", "slot": 0}
+{"event": "admit", "agent": 5, "t_s": 32.64488094300032, "reserved": 23616, "residents": 3, "running": 2, "slot": 0, "demand": 8256, "target": 8256}
+{"event": "state", "agent": 5, "t_s": 32.64489371900163, "reserved": 23616, "residents": 3, "running": 2, "old": "READY", "new": "RUNNING", "slot": 0}
+{"event": "dispatch", "agent": 5, "t_s": 32.644926379000026, "reserved": 23616, "residents": 3, "running": 3, "slot": 0, "step": 1, "input_tokens": 8192, "max_generation": 64, "demand": 8256, "agent_reservation": 8256}
+{"event": "arrival", "agent": 7, "t_s": 33.76451500700023, "reserved": 23616, "residents": 3, "running": 3, "arrival_s": 33.76255621307977, "demand": 2112}
+{"event": "request_finish", "agent": 5, "t_s": 36.49156404600035, "reserved": 23616, "residents": 3, "running": 2, "slot": 0, "step": 1, "status": "ok"}
+{"event": "state", "agent": 5, "t_s": 36.491651023001396, "reserved": 23616, "residents": 3, "running": 2, "old": "RUNNING", "new": "WAITING_TOOL", "slot": 0}
+{"event": "tool_start", "agent": 5, "t_s": 36.49167535500055, "reserved": 23616, "residents": 3, "running": 2, "tool_ready_t_s": 37.49163513900021, "delay_s": 1}
+{"event": "state", "agent": 5, "t_s": 37.493126246999964, "reserved": 23616, "residents": 3, "running": 2, "old": "WAITING_TOOL", "new": "READY", "slot": 0}
+{"event": "tool_ready", "agent": 5, "t_s": 37.49319201800063, "reserved": 23616, "residents": 3, "running": 2, "step": 2, "demand": 9280}
+{"event": "reservation", "agent": 5, "t_s": 37.493278785001166, "reserved": 24640, "residents": 3, "running": 2, "old": 8256, "new": 9280, "delta": 1024, "slot": 0}
+{"event": "state", "agent": 5, "t_s": 37.49330629399992, "reserved": 24640, "residents": 3, "running": 2, "old": "READY", "new": "RUNNING", "slot": 0}
+{"event": "dispatch", "agent": 5, "t_s": 37.493335406999904, "reserved": 24640, "residents": 3, "running": 3, "slot": 0, "step": 2, "input_tokens": 9216, "max_generation": 64, "demand": 9280, "agent_reservation": 9280}
+{"event": "request_finish", "agent": 5, "t_s": 38.970167078001396, "reserved": 24640, "residents": 3, "running": 2, "slot": 0, "step": 2, "status": "ok"}
+{"event": "state", "agent": 5, "t_s": 38.970218468000894, "reserved": 24640, "residents": 3, "running": 2, "old": "RUNNING", "new": "WAITING_TOOL", "slot": 0}
+{"event": "tool_start", "agent": 5, "t_s": 38.97022882700003, "reserved": 24640, "residents": 3, "running": 2, "tool_ready_t_s": 39.97020831000009, "delay_s": 1}
+{"event": "state", "agent": 5, "t_s": 39.97159139500036, "reserved": 24640, "residents": 3, "running": 2, "old": "WAITING_TOOL", "new": "READY", "slot": 0}
+{"event": "tool_ready", "agent": 5, "t_s": 39.971666065001045, "reserved": 24640, "residents": 3, "running": 2, "step": 3, "demand": 10304}
+{"event": "reservation", "agent": 5, "t_s": 39.97184597700107, "reserved": 25664, "residents": 3, "running": 2, "old": 9280, "new": 10304, "delta": 1024, "slot": 0}
+{"event": "state", "agent": 5, "t_s": 39.97193326700108, "reserved": 25664, "residents": 3, "running": 2, "old": "READY", "new": "RUNNING", "slot": 0}
+{"event": "dispatch", "agent": 5, "t_s": 39.97202674100117, "reserved": 25664, "residents": 3, "running": 3, "slot": 0, "step": 3, "input_tokens": 10240, "max_generation": 64, "demand": 10304, "agent_reservation": 10304}
+{"event": "arrival", "agent": 8, "t_s": 40.59528684399993, "reserved": 25664, "residents": 3, "running": 3, "arrival_s": 40.593849211113934, "demand": 4160}
+{"event": "request_finish", "agent": 5, "t_s": 41.452326934000666, "reserved": 25664, "residents": 3, "running": 2, "slot": 0, "step": 3, "status": "ok"}
+{"event": "erase", "agent": 5, "t_s": 41.474319677001404, "reserved": 25664, "residents": 3, "running": 2, "slot": 0, "reason": "completed", "n_erased": 10303, "duration_ms": 21.925674998783506}
+{"event": "reservation", "agent": 5, "t_s": 41.474381093001284, "reserved": 15360, "residents": 2, "running": 2, "old": 10304, "new": 0, "delta": -10304, "slot": null}
+{"event": "release", "agent": 5, "t_s": 41.47440626500065, "reserved": 15360, "residents": 2, "running": 2, "slot": 0, "reason": "completed"}
+{"event": "state", "agent": 5, "t_s": 41.474438311000995, "reserved": 15360, "residents": 2, "running": 2, "old": "RUNNING", "new": "COMPLETED", "slot": null}
+{"event": "finish", "agent": 5, "t_s": 41.47446891400068, "reserved": 15360, "residents": 2, "running": 2, "status": "COMPLETED", "steps_completed": 3, "reason": null}
+{"event": "reservation", "agent": 6, "t_s": 41.474614864000614, "reserved": 17472, "residents": 3, "running": 2, "old": 0, "new": 2112, "delta": 2112, "slot": 0}
+{"event": "state", "agent": 6, "t_s": 41.47463997500017, "reserved": 17472, "residents": 3, "running": 2, "old": "QUEUED", "new": "READY", "slot": 0}
+{"event": "admit", "agent": 6, "t_s": 41.47465695000028, "reserved": 17472, "residents": 3, "running": 2, "slot": 0, "demand": 2112, "target": 2112}
+{"event": "state", "agent": 6, "t_s": 41.47467465699992, "reserved": 17472, "residents": 3, "running": 2, "old": "READY", "new": "RUNNING", "slot": 0}
+{"event": "dispatch", "agent": 6, "t_s": 41.47470376599995, "reserved": 17472, "residents": 3, "running": 3, "slot": 0, "step": 1, "input_tokens": 2048, "max_generation": 64, "demand": 2112, "agent_reservation": 2112}
+{"event": "request_finish", "agent": 2, "t_s": 42.92136164100157, "reserved": 17472, "residents": 3, "running": 2, "slot": 2, "step": 3, "status": "ok"}
+{"event": "erase", "agent": 2, "t_s": 42.93615728200166, "reserved": 17472, "residents": 3, "running": 2, "slot": 2, "reason": "completed", "n_erased": 5631, "duration_ms": 14.743895000719931}
+{"event": "reservation", "agent": 2, "t_s": 42.9362227670008, "reserved": 11840, "residents": 2, "running": 2, "old": 5632, "new": 0, "delta": -5632, "slot": null}
+{"event": "release", "agent": 2, "t_s": 42.93623777799985, "reserved": 11840, "residents": 2, "running": 2, "slot": 2, "reason": "completed"}
+{"event": "state", "agent": 2, "t_s": 42.936264674000995, "reserved": 11840, "residents": 2, "running": 2, "old": "RUNNING", "new": "COMPLETED", "slot": null}
+{"event": "finish", "agent": 2, "t_s": 42.936274213001525, "reserved": 11840, "residents": 2, "running": 2, "status": "COMPLETED", "steps_completed": 3, "reason": null}
+{"event": "request_finish", "agent": 4, "t_s": 42.936708137000096, "reserved": 11840, "residents": 2, "running": 1, "slot": 1, "step": 2, "status": "ok"}
+{"event": "state", "agent": 4, "t_s": 42.93673441100145, "reserved": 11840, "residents": 2, "running": 1, "old": "RUNNING", "new": "WAITING_TOOL", "slot": 1}
+{"event": "tool_start", "agent": 4, "t_s": 42.93674442200063, "reserved": 11840, "residents": 2, "running": 1, "tool_ready_t_s": 43.93672997200156, "delay_s": 1}
+{"event": "reservation", "agent": 7, "t_s": 42.93682452700159, "reserved": 13952, "residents": 3, "running": 1, "old": 0, "new": 2112, "delta": 2112, "slot": 2}
+{"event": "state", "agent": 7, "t_s": 42.936836251001296, "reserved": 13952, "residents": 3, "running": 1, "old": "QUEUED", "new": "READY", "slot": 2}
+{"event": "admit", "agent": 7, "t_s": 42.936843556000895, "reserved": 13952, "residents": 3, "running": 1, "slot": 2, "demand": 2112, "target": 2112}
+{"event": "state", "agent": 7, "t_s": 42.936850671001594, "reserved": 13952, "residents": 3, "running": 1, "old": "READY", "new": "RUNNING", "slot": 2}
+{"event": "dispatch", "agent": 7, "t_s": 42.93686921900007, "reserved": 13952, "residents": 3, "running": 2, "slot": 2, "step": 1, "input_tokens": 2048, "max_generation": 64, "demand": 2112, "agent_reservation": 2112}
+{"event": "arrival", "agent": 9, "t_s": 43.33976528400126, "reserved": 13952, "residents": 3, "running": 2, "arrival_s": 43.33846738683565, "demand": 8704}
+{"event": "state", "agent": 4, "t_s": 43.937689760001376, "reserved": 13952, "residents": 3, "running": 2, "old": "WAITING_TOOL", "new": "READY", "slot": 1}
+{"event": "tool_ready", "agent": 4, "t_s": 43.93774823000058, "reserved": 13952, "residents": 3, "running": 2, "step": 3, "demand": 10752}
+{"event": "reservation", "agent": 4, "t_s": 43.93778661000033, "reserved": 14976, "residents": 3, "running": 2, "old": 9728, "new": 10752, "delta": 1024, "slot": 1}
+{"event": "state", "agent": 4, "t_s": 43.937797372000205, "reserved": 14976, "residents": 3, "running": 2, "old": "READY", "new": "RUNNING", "slot": 1}
+{"event": "dispatch", "agent": 4, "t_s": 43.93782368600114, "reserved": 14976, "residents": 3, "running": 3, "slot": 1, "step": 3, "input_tokens": 10240, "max_generation": 512, "demand": 10752, "agent_reservation": 10752}
+{"event": "request_finish", "agent": 6, "t_s": 44.42241923000074, "reserved": 14976, "residents": 3, "running": 2, "slot": 0, "step": 1, "status": "ok"}
+{"event": "state", "agent": 6, "t_s": 44.42249227100001, "reserved": 14976, "residents": 3, "running": 2, "old": "RUNNING", "new": "WAITING_TOOL", "slot": 0}
+{"event": "tool_start", "agent": 6, "t_s": 44.422525961001156, "reserved": 14976, "residents": 3, "running": 2, "tool_ready_t_s": 45.42247936500098, "delay_s": 1}
+{"event": "arrival", "agent": 10, "t_s": 44.60908447300062, "reserved": 14976, "residents": 3, "running": 2, "arrival_s": 44.60814212213088, "demand": 4608}
+{"event": "request_finish", "agent": 7, "t_s": 45.012858922000305, "reserved": 14976, "residents": 3, "running": 1, "slot": 2, "step": 1, "status": "ok"}
+{"event": "state", "agent": 7, "t_s": 45.01295349800057, "reserved": 14976, "residents": 3, "running": 1, "old": "RUNNING", "new": "WAITING_TOOL", "slot": 2}
+{"event": "tool_start", "agent": 7, "t_s": 45.012977508000404, "reserved": 14976, "residents": 3, "running": 1, "tool_ready_t_s": 46.012892201000795, "delay_s": 1}
+{"event": "state", "agent": 6, "t_s": 45.42483910300143, "reserved": 14976, "residents": 3, "running": 1, "old": "WAITING_TOOL", "new": "READY", "slot": 0}
+{"event": "tool_ready", "agent": 6, "t_s": 45.42488550900089, "reserved": 14976, "residents": 3, "running": 1, "step": 2, "demand": 2624}
+{"event": "reservation", "agent": 6, "t_s": 45.42495590500039, "reserved": 15488, "residents": 3, "running": 1, "old": 2112, "new": 2624, "delta": 512, "slot": 0}
+{"event": "state", "agent": 6, "t_s": 45.424976788001004, "reserved": 15488, "residents": 3, "running": 1, "old": "READY", "new": "RUNNING", "slot": 0}
+{"event": "dispatch", "agent": 6, "t_s": 45.425000517001536, "reserved": 15488, "residents": 3, "running": 2, "slot": 0, "step": 2, "input_tokens": 2560, "max_generation": 64, "demand": 2624, "agent_reservation": 2624}
+{"event": "state", "agent": 7, "t_s": 46.01391500600039, "reserved": 15488, "residents": 3, "running": 2, "old": "WAITING_TOOL", "new": "READY", "slot": 2}
+{"event": "tool_ready", "agent": 7, "t_s": 46.01397174400154, "reserved": 15488, "residents": 3, "running": 2, "step": 2, "demand": 2624}
+{"event": "reservation", "agent": 7, "t_s": 46.014015535, "reserved": 16000, "residents": 3, "running": 2, "old": 2112, "new": 2624, "delta": 512, "slot": 2}
+{"event": "state", "agent": 7, "t_s": 46.0140351150003, "reserved": 16000, "residents": 3, "running": 2, "old": "READY", "new": "RUNNING", "slot": 2}
+{"event": "dispatch", "agent": 7, "t_s": 46.014054504999876, "reserved": 16000, "residents": 3, "running": 3, "slot": 2, "step": 2, "input_tokens": 2560, "max_generation": 64, "demand": 2624, "agent_reservation": 2624}
+{"event": "request_finish", "agent": 6, "t_s": 46.682981615000244, "reserved": 16000, "residents": 3, "running": 2, "slot": 0, "step": 2, "status": "ok"}
+{"event": "state", "agent": 6, "t_s": 46.683033775001604, "reserved": 16000, "residents": 3, "running": 2, "old": "RUNNING", "new": "WAITING_TOOL", "slot": 0}
+{"event": "tool_start", "agent": 6, "t_s": 46.68304824700135, "reserved": 16000, "residents": 3, "running": 2, "tool_ready_t_s": 47.683019563000926, "delay_s": 1}
+{"event": "request_finish", "agent": 7, "t_s": 47.1394752060005, "reserved": 16000, "residents": 3, "running": 1, "slot": 2, "step": 2, "status": "ok"}
+{"event": "state", "agent": 7, "t_s": 47.13952810699993, "reserved": 16000, "residents": 3, "running": 1, "old": "RUNNING", "new": "WAITING_TOOL", "slot": 2}
+{"event": "tool_start", "agent": 7, "t_s": 47.13954125700002, "reserved": 16000, "residents": 3, "running": 1, "tool_ready_t_s": 48.13951823200114, "delay_s": 1}
+{"event": "state", "agent": 6, "t_s": 47.684423894001156, "reserved": 16000, "residents": 3, "running": 1, "old": "WAITING_TOOL", "new": "READY", "slot": 0}
+{"event": "tool_ready", "agent": 6, "t_s": 47.68449481300013, "reserved": 16000, "residents": 3, "running": 1, "step": 3, "demand": 3136}
+{"event": "reservation", "agent": 6, "t_s": 47.68458227700103, "reserved": 16512, "residents": 3, "running": 1, "old": 2624, "new": 3136, "delta": 512, "slot": 0}
+{"event": "state", "agent": 6, "t_s": 47.684609359001115, "reserved": 16512, "residents": 3, "running": 1, "old": "READY", "new": "RUNNING", "slot": 0}
+{"event": "dispatch", "agent": 6, "t_s": 47.68464345100074, "reserved": 16512, "residents": 3, "running": 2, "slot": 0, "step": 3, "input_tokens": 3072, "max_generation": 64, "demand": 3136, "agent_reservation": 3136}
+{"event": "state", "agent": 7, "t_s": 48.140611756, "reserved": 16512, "residents": 3, "running": 2, "old": "WAITING_TOOL", "new": "READY", "slot": 2}
+{"event": "tool_ready", "agent": 7, "t_s": 48.140683265000916, "reserved": 16512, "residents": 3, "running": 2, "step": 3, "demand": 3136}
+{"event": "reservation", "agent": 7, "t_s": 48.1407706300015, "reserved": 17024, "residents": 3, "running": 2, "old": 2624, "new": 3136, "delta": 512, "slot": 2}
+{"event": "state", "agent": 7, "t_s": 48.14079698000023, "reserved": 17024, "residents": 3, "running": 2, "old": "READY", "new": "RUNNING", "slot": 2}
+{"event": "dispatch", "agent": 7, "t_s": 48.14083185400159, "reserved": 17024, "residents": 3, "running": 3, "slot": 2, "step": 3, "input_tokens": 3072, "max_generation": 64, "demand": 3136, "agent_reservation": 3136}
+{"event": "request_finish", "agent": 6, "t_s": 48.95771907000017, "reserved": 17024, "residents": 3, "running": 2, "slot": 0, "step": 3, "status": "ok"}
+{"event": "erase", "agent": 6, "t_s": 48.976496154000415, "reserved": 17024, "residents": 3, "running": 2, "slot": 0, "reason": "completed", "n_erased": 3135, "duration_ms": 18.73463900119532}
+{"event": "reservation", "agent": 6, "t_s": 48.97653452300074, "reserved": 13888, "residents": 2, "running": 2, "old": 3136, "new": 0, "delta": -3136, "slot": null}
+{"event": "release", "agent": 6, "t_s": 48.97654585000055, "reserved": 13888, "residents": 2, "running": 2, "slot": 0, "reason": "completed"}
+{"event": "state", "agent": 6, "t_s": 48.97656485000152, "reserved": 13888, "residents": 2, "running": 2, "old": "RUNNING", "new": "COMPLETED", "slot": null}
+{"event": "finish", "agent": 6, "t_s": 48.976573443000234, "reserved": 13888, "residents": 2, "running": 2, "status": "COMPLETED", "steps_completed": 3, "reason": null}
+{"event": "reservation", "agent": 8, "t_s": 48.976636380000855, "reserved": 18048, "residents": 3, "running": 2, "old": 0, "new": 4160, "delta": 4160, "slot": 0}
+{"event": "state", "agent": 8, "t_s": 48.97664727600022, "reserved": 18048, "residents": 3, "running": 2, "old": "QUEUED", "new": "READY", "slot": 0}
+{"event": "admit", "agent": 8, "t_s": 48.97665469800086, "reserved": 18048, "residents": 3, "running": 2, "slot": 0, "demand": 4160, "target": 4160}
+{"event": "state", "agent": 8, "t_s": 48.9766619990005, "reserved": 18048, "residents": 3, "running": 2, "old": "READY", "new": "RUNNING", "slot": 0}
+{"event": "dispatch", "agent": 8, "t_s": 48.97667785300109, "reserved": 18048, "residents": 3, "running": 3, "slot": 0, "step": 1, "input_tokens": 4096, "max_generation": 64, "demand": 4160, "agent_reservation": 4160}
+{"event": "request_finish", "agent": 7, "t_s": 50.605627779001225, "reserved": 18048, "residents": 3, "running": 2, "slot": 2, "step": 3, "status": "ok"}
+{"event": "erase", "agent": 7, "t_s": 50.62623933600116, "reserved": 18048, "residents": 3, "running": 2, "slot": 2, "reason": "completed", "n_erased": 3135, "duration_ms": 20.556755000143312}
+{"event": "reservation", "agent": 7, "t_s": 50.62627808400066, "reserved": 14912, "residents": 2, "running": 2, "old": 3136, "new": 0, "delta": -3136, "slot": null}
+{"event": "release", "agent": 7, "t_s": 50.62629069000104, "reserved": 14912, "residents": 2, "running": 2, "slot": 2, "reason": "completed"}
+{"event": "state", "agent": 7, "t_s": 50.626320190000115, "reserved": 14912, "residents": 2, "running": 2, "old": "RUNNING", "new": "COMPLETED", "slot": null}
+{"event": "finish", "agent": 7, "t_s": 50.626334398000836, "reserved": 14912, "residents": 2, "running": 2, "status": "COMPLETED", "steps_completed": 3, "reason": null}
+{"event": "reservation", "agent": 9, "t_s": 50.626398027001414, "reserved": 23616, "residents": 3, "running": 2, "old": 0, "new": 8704, "delta": 8704, "slot": 2}
+{"event": "state", "agent": 9, "t_s": 50.626409861000866, "reserved": 23616, "residents": 3, "running": 2, "old": "QUEUED", "new": "READY", "slot": 2}
+{"event": "admit", "agent": 9, "t_s": 50.62641805800013, "reserved": 23616, "residents": 3, "running": 2, "slot": 2, "demand": 8704, "target": 8704}
+{"event": "state", "agent": 9, "t_s": 50.626426114000424, "reserved": 23616, "residents": 3, "running": 2, "old": "READY", "new": "RUNNING", "slot": 2}
+{"event": "dispatch", "agent": 9, "t_s": 50.626443389001, "reserved": 23616, "residents": 3, "running": 3, "slot": 2, "step": 1, "input_tokens": 8192, "max_generation": 512, "demand": 8704, "agent_reservation": 8704}
+{"event": "request_finish", "agent": 8, "t_s": 54.04691644600098, "reserved": 23616, "residents": 3, "running": 2, "slot": 0, "step": 1, "status": "ok"}
+{"event": "state", "agent": 8, "t_s": 54.04697166799997, "reserved": 23616, "residents": 3, "running": 2, "old": "RUNNING", "new": "WAITING_TOOL", "slot": 0}
+{"event": "tool_start", "agent": 8, "t_s": 54.046982159001345, "reserved": 23616, "residents": 3, "running": 2, "tool_ready_t_s": 55.04696080600115, "delay_s": 1}
+{"event": "state", "agent": 8, "t_s": 55.04831543700129, "reserved": 23616, "residents": 3, "running": 2, "old": "WAITING_TOOL", "new": "READY", "slot": 0}
+{"event": "tool_ready", "agent": 8, "t_s": 55.04839444600111, "reserved": 23616, "residents": 3, "running": 2, "step": 2, "demand": 4672}
+{"event": "reservation", "agent": 8, "t_s": 55.048482239000805, "reserved": 24128, "residents": 3, "running": 2, "old": 4160, "new": 4672, "delta": 512, "slot": 0}
+{"event": "state", "agent": 8, "t_s": 55.04852945099992, "reserved": 24128, "residents": 3, "running": 2, "old": "READY", "new": "RUNNING", "slot": 0}
+{"event": "dispatch", "agent": 8, "t_s": 55.04857595100111, "reserved": 24128, "residents": 3, "running": 3, "slot": 0, "step": 2, "input_tokens": 4608, "max_generation": 64, "demand": 4672, "agent_reservation": 4672}
+{"event": "request_finish", "agent": 8, "t_s": 56.30713808400105, "reserved": 24128, "residents": 3, "running": 2, "slot": 0, "step": 2, "status": "ok"}
+{"event": "state", "agent": 8, "t_s": 56.307211135001126, "reserved": 24128, "residents": 3, "running": 2, "old": "RUNNING", "new": "WAITING_TOOL", "slot": 0}
+{"event": "tool_start", "agent": 8, "t_s": 56.30724972400094, "reserved": 24128, "residents": 3, "running": 2, "tool_ready_t_s": 57.3071998180003, "delay_s": 1}
+{"event": "request_finish", "agent": 4, "t_s": 56.47246934100076, "reserved": 24128, "residents": 3, "running": 1, "slot": 1, "step": 3, "status": "ok"}
+{"event": "erase", "agent": 4, "t_s": 56.48740435700165, "reserved": 24128, "residents": 3, "running": 1, "slot": 1, "reason": "completed", "n_erased": 10751, "duration_ms": 14.885550999679253}
+{"event": "reservation", "agent": 4, "t_s": 56.48743433300115, "reserved": 13376, "residents": 2, "running": 1, "old": 10752, "new": 0, "delta": -10752, "slot": null}
+{"event": "release", "agent": 4, "t_s": 56.48744553000142, "reserved": 13376, "residents": 2, "running": 1, "slot": 1, "reason": "completed"}
+{"event": "state", "agent": 4, "t_s": 56.48745965099988, "reserved": 13376, "residents": 2, "running": 1, "old": "RUNNING", "new": "COMPLETED", "slot": null}
+{"event": "finish", "agent": 4, "t_s": 56.48746802400092, "reserved": 13376, "residents": 2, "running": 1, "status": "COMPLETED", "steps_completed": 3, "reason": null}
+{"event": "reservation", "agent": 10, "t_s": 56.487535977001244, "reserved": 17984, "residents": 3, "running": 1, "old": 0, "new": 4608, "delta": 4608, "slot": 1}
+{"event": "state", "agent": 10, "t_s": 56.48754695400021, "reserved": 17984, "residents": 3, "running": 1, "old": "QUEUED", "new": "READY", "slot": 1}
+{"event": "admit", "agent": 10, "t_s": 56.48755970300044, "reserved": 17984, "residents": 3, "running": 1, "slot": 1, "demand": 4608, "target": 4608}
+{"event": "state", "agent": 10, "t_s": 56.4875672750004, "reserved": 17984, "residents": 3, "running": 1, "old": "READY", "new": "RUNNING", "slot": 1}
+{"event": "dispatch", "agent": 10, "t_s": 56.48758195700066, "reserved": 17984, "residents": 3, "running": 2, "slot": 1, "step": 1, "input_tokens": 4096, "max_generation": 512, "demand": 4608, "agent_reservation": 4608}
+{"event": "state", "agent": 8, "t_s": 57.309765698000774, "reserved": 17984, "residents": 3, "running": 2, "old": "WAITING_TOOL", "new": "READY", "slot": 0}
+{"event": "tool_ready", "agent": 8, "t_s": 57.309843553000974, "reserved": 17984, "residents": 3, "running": 2, "step": 3, "demand": 5184}
+{"event": "reservation", "agent": 8, "t_s": 57.309891187000176, "reserved": 18496, "residents": 3, "running": 2, "old": 4672, "new": 5184, "delta": 512, "slot": 0}
+{"event": "state", "agent": 8, "t_s": 57.30990209900119, "reserved": 18496, "residents": 3, "running": 2, "old": "READY", "new": "RUNNING", "slot": 0}
+{"event": "dispatch", "agent": 8, "t_s": 57.309921227000814, "reserved": 18496, "residents": 3, "running": 3, "slot": 0, "step": 3, "input_tokens": 5120, "max_generation": 64, "demand": 5184, "agent_reservation": 5184}
+{"event": "request_finish", "agent": 8, "t_s": 59.30045122100091, "reserved": 18496, "residents": 3, "running": 2, "slot": 0, "step": 3, "status": "ok"}
+{"event": "erase", "agent": 8, "t_s": 59.32282412800123, "reserved": 18496, "residents": 3, "running": 2, "slot": 0, "reason": "completed", "n_erased": 5183, "duration_ms": 22.312066999802482}
+{"event": "reservation", "agent": 8, "t_s": 59.32285622300151, "reserved": 13312, "residents": 2, "running": 2, "old": 5184, "new": 0, "delta": -5184, "slot": null}
+{"event": "release", "agent": 8, "t_s": 59.32286724400001, "reserved": 13312, "residents": 2, "running": 2, "slot": 0, "reason": "completed"}
+{"event": "state", "agent": 8, "t_s": 59.322883146000095, "reserved": 13312, "residents": 2, "running": 2, "old": "RUNNING", "new": "COMPLETED", "slot": null}
+{"event": "finish", "agent": 8, "t_s": 59.32289181300075, "reserved": 13312, "residents": 2, "running": 2, "status": "COMPLETED", "steps_completed": 3, "reason": null}
+{"event": "arrival", "agent": 11, "t_s": 62.51635993000127, "reserved": 13312, "residents": 2, "running": 2, "arrival_s": 62.512127000891326, "demand": 2560}
+{"event": "reservation", "agent": 11, "t_s": 62.51642925800115, "reserved": 15872, "residents": 3, "running": 2, "old": 0, "new": 2560, "delta": 2560, "slot": 0}
+{"event": "state", "agent": 11, "t_s": 62.516452315001516, "reserved": 15872, "residents": 3, "running": 2, "old": "QUEUED", "new": "READY", "slot": 0}
+{"event": "admit", "agent": 11, "t_s": 62.51646144900042, "reserved": 15872, "residents": 3, "running": 2, "slot": 0, "demand": 2560, "target": 2560}
+{"event": "state", "agent": 11, "t_s": 62.51647038300143, "reserved": 15872, "residents": 3, "running": 2, "old": "READY", "new": "RUNNING", "slot": 0}
+{"event": "dispatch", "agent": 11, "t_s": 62.51648796000154, "reserved": 15872, "residents": 3, "running": 3, "slot": 0, "step": 1, "input_tokens": 2048, "max_generation": 512, "demand": 2560, "agent_reservation": 2560}
+{"event": "request_finish", "agent": 9, "t_s": 63.948126843000864, "reserved": 15872, "residents": 3, "running": 2, "slot": 2, "step": 1, "status": "ok"}
+{"event": "state", "agent": 9, "t_s": 63.94816979999996, "reserved": 15872, "residents": 3, "running": 2, "old": "RUNNING", "new": "WAITING_TOOL", "slot": 2}
+{"event": "tool_start", "agent": 9, "t_s": 63.94817981600136, "reserved": 15872, "residents": 3, "running": 2, "tool_ready_t_s": 64.94816073600123, "delay_s": 1}
+{"event": "state", "agent": 9, "t_s": 64.94951691800088, "reserved": 15872, "residents": 3, "running": 2, "old": "WAITING_TOOL", "new": "READY", "slot": 2}
+{"event": "tool_ready", "agent": 9, "t_s": 64.94958033200055, "reserved": 15872, "residents": 3, "running": 2, "step": 2, "demand": 9728}
+{"event": "reservation", "agent": 9, "t_s": 64.94966790500075, "reserved": 16896, "residents": 3, "running": 2, "old": 8704, "new": 9728, "delta": 1024, "slot": 2}
+{"event": "state", "agent": 9, "t_s": 64.94969431600111, "reserved": 16896, "residents": 3, "running": 2, "old": "READY", "new": "RUNNING", "slot": 2}
+{"event": "dispatch", "agent": 9, "t_s": 64.94973011700131, "reserved": 16896, "residents": 3, "running": 3, "slot": 2, "step": 2, "input_tokens": 9216, "max_generation": 512, "demand": 9728, "agent_reservation": 9728}
+{"event": "request_finish", "agent": 10, "t_s": 67.3101973390003, "reserved": 16896, "residents": 3, "running": 2, "slot": 1, "step": 1, "status": "ok"}
+{"event": "state", "agent": 10, "t_s": 67.31026669600033, "reserved": 16896, "residents": 3, "running": 2, "old": "RUNNING", "new": "WAITING_TOOL", "slot": 1}
+{"event": "tool_start", "agent": 10, "t_s": 67.31030169500082, "reserved": 16896, "residents": 3, "running": 2, "tool_ready_t_s": 68.31025643600151, "delay_s": 1}
+{"event": "state", "agent": 10, "t_s": 68.3116060400007, "reserved": 16896, "residents": 3, "running": 2, "old": "WAITING_TOOL", "new": "READY", "slot": 1}
+{"event": "tool_ready", "agent": 10, "t_s": 68.31164167000134, "reserved": 16896, "residents": 3, "running": 2, "step": 2, "demand": 5120}
+{"event": "reservation", "agent": 10, "t_s": 68.31167898400054, "reserved": 17408, "residents": 3, "running": 2, "old": 4608, "new": 5120, "delta": 512, "slot": 1}
+{"event": "state", "agent": 10, "t_s": 68.31169890300043, "reserved": 17408, "residents": 3, "running": 2, "old": "READY", "new": "RUNNING", "slot": 1}
+{"event": "dispatch", "agent": 10, "t_s": 68.31171856200126, "reserved": 17408, "residents": 3, "running": 3, "slot": 1, "step": 2, "input_tokens": 4608, "max_generation": 512, "demand": 5120, "agent_reservation": 5120}
+{"event": "request_finish", "agent": 11, "t_s": 72.33745901400107, "reserved": 17408, "residents": 3, "running": 2, "slot": 0, "step": 1, "status": "ok"}
+{"event": "state", "agent": 11, "t_s": 72.33751482400112, "reserved": 17408, "residents": 3, "running": 2, "old": "RUNNING", "new": "WAITING_TOOL", "slot": 0}
+{"event": "tool_start", "agent": 11, "t_s": 72.33752909800023, "reserved": 17408, "residents": 3, "running": 2, "tool_ready_t_s": 73.33750290500029, "delay_s": 1}
+{"event": "state", "agent": 11, "t_s": 73.3387563310007, "reserved": 17408, "residents": 3, "running": 2, "old": "WAITING_TOOL", "new": "READY", "slot": 0}
+{"event": "tool_ready", "agent": 11, "t_s": 73.33878949500104, "reserved": 17408, "residents": 3, "running": 2, "step": 2, "demand": 3072}
+{"event": "reservation", "agent": 11, "t_s": 73.33882386200094, "reserved": 17920, "residents": 3, "running": 2, "old": 2560, "new": 3072, "delta": 512, "slot": 0}
+{"event": "state", "agent": 11, "t_s": 73.33883565500037, "reserved": 17920, "residents": 3, "running": 2, "old": "READY", "new": "RUNNING", "slot": 0}
+{"event": "dispatch", "agent": 11, "t_s": 73.33885503300007, "reserved": 17920, "residents": 3, "running": 3, "slot": 0, "step": 2, "input_tokens": 2560, "max_generation": 512, "demand": 3072, "agent_reservation": 3072}
+{"event": "request_finish", "agent": 9, "t_s": 74.16335028200047, "reserved": 17920, "residents": 3, "running": 2, "slot": 2, "step": 2, "status": "ok"}
+{"event": "state", "agent": 9, "t_s": 74.16339732400047, "reserved": 17920, "residents": 3, "running": 2, "old": "RUNNING", "new": "WAITING_TOOL", "slot": 2}
+{"event": "tool_start", "agent": 9, "t_s": 74.16340796500117, "reserved": 17920, "residents": 3, "running": 2, "tool_ready_t_s": 75.163386102, "delay_s": 1}
+{"event": "state", "agent": 9, "t_s": 75.16478527200161, "reserved": 17920, "residents": 3, "running": 2, "old": "WAITING_TOOL", "new": "READY", "slot": 2}
+{"event": "tool_ready", "agent": 9, "t_s": 75.16484872600086, "reserved": 17920, "residents": 3, "running": 2, "step": 3, "demand": 10752}
+{"event": "reservation", "agent": 9, "t_s": 75.16489092800111, "reserved": 18944, "residents": 3, "running": 2, "old": 9728, "new": 10752, "delta": 1024, "slot": 2}
+{"event": "state", "agent": 9, "t_s": 75.16494919100114, "reserved": 18944, "residents": 3, "running": 2, "old": "READY", "new": "RUNNING", "slot": 2}
+{"event": "dispatch", "agent": 9, "t_s": 75.16498861800028, "reserved": 18944, "residents": 3, "running": 3, "slot": 2, "step": 3, "input_tokens": 10240, "max_generation": 512, "demand": 10752, "agent_reservation": 10752}
+{"event": "request_finish", "agent": 10, "t_s": 77.65601665900067, "reserved": 18944, "residents": 3, "running": 2, "slot": 1, "step": 2, "status": "ok"}
+{"event": "state", "agent": 10, "t_s": 77.65614639200066, "reserved": 18944, "residents": 3, "running": 2, "old": "RUNNING", "new": "WAITING_TOOL", "slot": 1}
+{"event": "tool_start", "agent": 10, "t_s": 77.65620416500133, "reserved": 18944, "residents": 3, "running": 2, "tool_ready_t_s": 78.6561326050014, "delay_s": 1}
+{"event": "state", "agent": 10, "t_s": 78.657165007, "reserved": 18944, "residents": 3, "running": 2, "old": "WAITING_TOOL", "new": "READY", "slot": 1}
+{"event": "tool_ready", "agent": 10, "t_s": 78.65722563200143, "reserved": 18944, "residents": 3, "running": 2, "step": 3, "demand": 5632}
+{"event": "reservation", "agent": 10, "t_s": 78.6573027150007, "reserved": 19456, "residents": 3, "running": 2, "old": 5120, "new": 5632, "delta": 512, "slot": 1}
+{"event": "state", "agent": 10, "t_s": 78.6573515, "reserved": 19456, "residents": 3, "running": 2, "old": "READY", "new": "RUNNING", "slot": 1}
+{"event": "dispatch", "agent": 10, "t_s": 78.6573894050016, "reserved": 19456, "residents": 3, "running": 3, "slot": 1, "step": 3, "input_tokens": 5120, "max_generation": 512, "demand": 5632, "agent_reservation": 5632}
+{"event": "request_finish", "agent": 11, "t_s": 82.69720816700101, "reserved": 19456, "residents": 3, "running": 2, "slot": 0, "step": 2, "status": "ok"}
+{"event": "state", "agent": 11, "t_s": 82.69727789200078, "reserved": 19456, "residents": 3, "running": 2, "old": "RUNNING", "new": "WAITING_TOOL", "slot": 0}
+{"event": "tool_start", "agent": 11, "t_s": 82.6973093530014, "reserved": 19456, "residents": 3, "running": 2, "tool_ready_t_s": 83.69726720200015, "delay_s": 1}
+{"event": "state", "agent": 11, "t_s": 83.6985994630013, "reserved": 19456, "residents": 3, "running": 2, "old": "WAITING_TOOL", "new": "READY", "slot": 0}
+{"event": "tool_ready", "agent": 11, "t_s": 83.698631665, "reserved": 19456, "residents": 3, "running": 2, "step": 3, "demand": 3584}
+{"event": "reservation", "agent": 11, "t_s": 83.69868466800108, "reserved": 19968, "residents": 3, "running": 2, "old": 3072, "new": 3584, "delta": 512, "slot": 0}
+{"event": "state", "agent": 11, "t_s": 83.69870245200036, "reserved": 19968, "residents": 3, "running": 2, "old": "READY", "new": "RUNNING", "slot": 0}
+{"event": "dispatch", "agent": 11, "t_s": 83.69872309200036, "reserved": 19968, "residents": 3, "running": 3, "slot": 0, "step": 3, "input_tokens": 3072, "max_generation": 512, "demand": 3584, "agent_reservation": 3584}
+{"event": "request_finish", "agent": 9, "t_s": 84.51792533000116, "reserved": 19968, "residents": 3, "running": 2, "slot": 2, "step": 3, "status": "ok"}
+{"event": "erase", "agent": 9, "t_s": 84.54062634700131, "reserved": 19968, "residents": 3, "running": 2, "slot": 2, "reason": "completed", "n_erased": 10751, "duration_ms": 22.645017999820993}
+{"event": "reservation", "agent": 9, "t_s": 84.54069250500106, "reserved": 9216, "residents": 2, "running": 2, "old": 10752, "new": 0, "delta": -10752, "slot": null}
+{"event": "release", "agent": 9, "t_s": 84.54071907600155, "reserved": 9216, "residents": 2, "running": 2, "slot": 2, "reason": "completed"}
+{"event": "state", "agent": 9, "t_s": 84.5407960950015, "reserved": 9216, "residents": 2, "running": 2, "old": "RUNNING", "new": "COMPLETED", "slot": null}
+{"event": "finish", "agent": 9, "t_s": 84.54080921100103, "reserved": 9216, "residents": 2, "running": 2, "status": "COMPLETED", "steps_completed": 3, "reason": null}
+{"event": "request_finish", "agent": 10, "t_s": 87.0043321789999, "reserved": 9216, "residents": 2, "running": 1, "slot": 1, "step": 3, "status": "ok"}
+{"event": "erase", "agent": 10, "t_s": 87.01876177800114, "reserved": 9216, "residents": 2, "running": 1, "slot": 1, "reason": "completed", "n_erased": 5631, "duration_ms": 14.353504000609973}
+{"event": "reservation", "agent": 10, "t_s": 87.01884103800148, "reserved": 3584, "residents": 1, "running": 1, "old": 5632, "new": 0, "delta": -5632, "slot": null}
+{"event": "release", "agent": 10, "t_s": 87.01886607800043, "reserved": 3584, "residents": 1, "running": 1, "slot": 1, "reason": "completed"}
+{"event": "state", "agent": 10, "t_s": 87.01890019400162, "reserved": 3584, "residents": 1, "running": 1, "old": "RUNNING", "new": "COMPLETED", "slot": null}
+{"event": "finish", "agent": 10, "t_s": 87.0189194049999, "reserved": 3584, "residents": 1, "running": 1, "status": "COMPLETED", "steps_completed": 3, "reason": null}
+{"event": "request_finish", "agent": 11, "t_s": 89.87468683800034, "reserved": 3584, "residents": 1, "running": 0, "slot": 0, "step": 3, "status": "ok"}
+{"event": "erase", "agent": 11, "t_s": 89.87630754800011, "reserved": 3584, "residents": 1, "running": 0, "slot": 0, "reason": "completed", "n_erased": 3583, "duration_ms": 1.5585810015181778}
+{"event": "reservation", "agent": 11, "t_s": 89.87633117299993, "reserved": 0, "residents": 0, "running": 0, "old": 3584, "new": 0, "delta": -3584, "slot": null}
+{"event": "release", "agent": 11, "t_s": 89.87634141300077, "reserved": 0, "residents": 0, "running": 0, "slot": 0, "reason": "completed"}
+{"event": "state", "agent": 11, "t_s": 89.87635739300094, "reserved": 0, "residents": 0, "running": 0, "old": "RUNNING", "new": "COMPLETED", "slot": null}
+{"event": "finish", "agent": 11, "t_s": 89.87636556899997, "reserved": 0, "residents": 0, "running": 0, "status": "COMPLETED", "steps_completed": 3, "reason": null}
+{"event": "end", "agent": null, "t_s": 89.87641448300019, "reserved": 0, "residents": 0, "running": 0, "abort_reason": null}

@@ -1,0 +1,2 @@
+kind,predict,agents,completed,completion_rate,p50_jct_s,p95_jct_s,p95_admission_wait_s,suspensions
+short,64,12,12,1.0,4.445243057873597,5.187334377824413,0.09362387387460558,0

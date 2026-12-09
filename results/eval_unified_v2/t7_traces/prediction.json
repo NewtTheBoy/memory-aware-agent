@@ -1,0 +1,11 @@
+{
+  "G_mean_s": 2.301,
+  "G_sd_s": 0.036,
+  "W_s": 40,
+  "fixed_cap3_predicted": 0.06396,
+  "fixed_cap10_predicted": 0.1587,
+  "predicted_speedup": 2.481,
+  "trace_sha256": "a86b87387caf17d295ac21207066c2b37eb6c4bd1a6bd73fc0e9a710e3e7cd66",
+  "scheduler": "frozen_v1",
+  "evaluation": "targeted supplementary experiment"
+}

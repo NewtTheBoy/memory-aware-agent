@@ -1,0 +1,2 @@
+kind,predict,agents,completed,completion_rate,p50_jct_s,p95_jct_s,p95_admission_wait_s,suspensions
+growth,64,8,8,1.0,26.09556521200011,32.18863555799999,0.001391085000250314,3

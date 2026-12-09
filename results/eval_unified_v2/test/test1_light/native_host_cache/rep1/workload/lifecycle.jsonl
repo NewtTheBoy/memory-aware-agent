@@ -1,0 +1,38 @@
+{"event": "start", "agent": null, "t_s": 0.00041029000021808315, "reserved": 0, "residents": 0, "running": 0, "policy": "native-fifo"}
+{"event": "arrival", "agent": 0, "t_s": 0.0008415160009462852, "reserved": 0, "residents": 0, "running": 0}
+{"event": "admit", "agent": 0, "t_s": 0.0008988460012915311, "reserved": 0, "residents": 0, "running": 0}
+{"event": "finish", "agent": 0, "t_s": 4.446902605001014, "reserved": 0, "residents": 0, "running": 0, "status": "COMPLETED"}
+{"event": "arrival", "agent": 1, "t_s": 15.762311481001234, "reserved": 0, "residents": 0, "running": 0}
+{"event": "admit", "agent": 1, "t_s": 15.762484261000282, "reserved": 0, "residents": 0, "running": 0}
+{"event": "finish", "agent": 1, "t_s": 20.471413053001015, "reserved": 0, "residents": 0, "running": 0, "status": "COMPLETED"}
+{"event": "arrival", "agent": 2, "t_s": 399.2582956340011, "reserved": 0, "residents": 0, "running": 0}
+{"event": "admit", "agent": 2, "t_s": 399.25844481400054, "reserved": 0, "residents": 0, "running": 0}
+{"event": "finish", "agent": 2, "t_s": 403.96932247600125, "reserved": 0, "residents": 0, "running": 0, "status": "COMPLETED"}
+{"event": "arrival", "agent": 3, "t_s": 421.331904562001, "reserved": 0, "residents": 0, "running": 0}
+{"event": "admit", "agent": 3, "t_s": 421.33201948900023, "reserved": 0, "residents": 0, "running": 0}
+{"event": "arrival", "agent": 4, "t_s": 423.2660427970004, "reserved": 0, "residents": 0, "running": 0}
+{"event": "admit", "agent": 4, "t_s": 423.266191789, "reserved": 0, "residents": 0, "running": 0}
+{"event": "finish", "agent": 3, "t_s": 427.30808810300005, "reserved": 0, "residents": 0, "running": 0, "status": "COMPLETED"}
+{"event": "finish", "agent": 4, "t_s": 429.7016004300003, "reserved": 0, "residents": 0, "running": 0, "status": "COMPLETED"}
+{"event": "arrival", "agent": 5, "t_s": 450.9472837430003, "reserved": 0, "residents": 0, "running": 0}
+{"event": "admit", "agent": 5, "t_s": 450.9474344400005, "reserved": 0, "residents": 0, "running": 0}
+{"event": "finish", "agent": 5, "t_s": 456.2586472150015, "reserved": 0, "residents": 0, "running": 0, "status": "COMPLETED"}
+{"event": "arrival", "agent": 6, "t_s": 526.7101553130015, "reserved": 0, "residents": 0, "running": 0}
+{"event": "admit", "agent": 6, "t_s": 526.7103096540013, "reserved": 0, "residents": 0, "running": 0}
+{"event": "finish", "agent": 6, "t_s": 531.5310946070003, "reserved": 0, "residents": 0, "running": 0, "status": "COMPLETED"}
+{"event": "arrival", "agent": 7, "t_s": 546.1870971290009, "reserved": 0, "residents": 0, "running": 0}
+{"event": "admit", "agent": 7, "t_s": 546.1872503020004, "reserved": 0, "residents": 0, "running": 0}
+{"event": "finish", "agent": 7, "t_s": 550.7759423620009, "reserved": 0, "residents": 0, "running": 0, "status": "COMPLETED"}
+{"event": "arrival", "agent": 8, "t_s": 579.252381747001, "reserved": 0, "residents": 0, "running": 0}
+{"event": "admit", "agent": 8, "t_s": 579.2524480230004, "reserved": 0, "residents": 0, "running": 0}
+{"event": "finish", "agent": 8, "t_s": 583.9511535900001, "reserved": 0, "residents": 0, "running": 0, "status": "COMPLETED"}
+{"event": "arrival", "agent": 9, "t_s": 588.2452381950006, "reserved": 0, "residents": 0, "running": 0}
+{"event": "admit", "agent": 9, "t_s": 588.2453586970005, "reserved": 0, "residents": 0, "running": 0}
+{"event": "finish", "agent": 9, "t_s": 592.7554453060002, "reserved": 0, "residents": 0, "running": 0, "status": "COMPLETED"}
+{"event": "arrival", "agent": 10, "t_s": 674.7474544860015, "reserved": 0, "residents": 0, "running": 0}
+{"event": "admit", "agent": 10, "t_s": 674.7475439690006, "reserved": 0, "residents": 0, "running": 0}
+{"event": "finish", "agent": 10, "t_s": 679.3702989220001, "reserved": 0, "residents": 0, "running": 0, "status": "COMPLETED"}
+{"event": "arrival", "agent": 11, "t_s": 679.9302545260016, "reserved": 0, "residents": 0, "running": 0}
+{"event": "admit", "agent": 11, "t_s": 679.930403929, "reserved": 0, "residents": 0, "running": 0}
+{"event": "finish", "agent": 11, "t_s": 684.3832028200013, "reserved": 0, "residents": 0, "running": 0, "status": "COMPLETED"}
+{"event": "end", "agent": null, "t_s": 684.3832993700016, "reserved": 0, "residents": 0, "running": 0, "abort_reason": null}

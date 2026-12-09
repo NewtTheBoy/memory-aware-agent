@@ -1,0 +1,60 @@
+{
+  "best_fixed_cap": 3,
+  "criterion": "All dev runs must complete and generate exact expected output; maximize sum(completed agents)/sum(makespan); ties choose smaller cap. No test data used.",
+  "scores": [
+    {
+      "cap": 2,
+      "eligible": true,
+      "complete_runs": 3,
+      "total_runs": 3,
+      "throughput": 0.11753037020238162
+    },
+    {
+      "cap": 3,
+      "eligible": true,
+      "complete_runs": 3,
+      "total_runs": 3,
+      "throughput": 0.12026459476271893
+    },
+    {
+      "cap": 4,
+      "eligible": false,
+      "complete_runs": 2,
+      "total_runs": 3,
+      "throughput": null
+    },
+    {
+      "cap": 6,
+      "eligible": false,
+      "complete_runs": 2,
+      "total_runs": 3,
+      "throughput": null
+    },
+    {
+      "cap": 8,
+      "eligible": false,
+      "complete_runs": 2,
+      "total_runs": 3,
+      "throughput": null
+    },
+    {
+      "cap": 12,
+      "eligible": false,
+      "complete_runs": 2,
+      "total_runs": 3,
+      "throughput": null
+    }
+  ],
+  "dev_traces": [
+    "dev1_short",
+    "dev2_balanced",
+    "dev3_longheavy"
+  ],
+  "repeats": 1,
+  "runtime": {
+    "pool": 32768,
+    "budget": 30720,
+    "per_slot": 12288,
+    "slots": 16
+  }
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "agent": 0,
+    "kind": "medium",
+    "arrival_s": 0.0,
+    "lengths": [
+      4096,
+      4608,
+      5120
+    ],
+    "predict": 512,
+    "tool_delay": 1
+  },
+  {
+    "agent": 1,
+    "kind": "medium",
+    "arrival_s": 0.9535203690074798,
+    "lengths": [
+      4096,
+      4608,
+      5120
+    ],
+    "predict": 64,
+    "tool_delay": 1
+  },
+  {
+    "agent": 2,
+    "kind": "short",
+    "arrival_s": 2.031578276081291,
+    "lengths": [
+      2048,
+      2560,
+      3072
+    ],
+    "predict": 64,
+    "tool_delay": 1
+  },
+  {
+    "agent": 3,
+    "kind": "long",
+    "arrival_s": 8.524507106673369,
+    "lengths": [
+      8192,
+      9216,
+      10240
+    ],
+    "predict": 512,
+    "tool_delay": 1
+  },
+  {
+    "agent": 4,
+    "kind": "medium",
+    "arrival_s": 13.389437253732432,
+    "lengths": [
+      4096,
+      4608,
+      5120
+    ],
+    "predict": 512,
+    "tool_delay": 1
+  },
+  {
+    "agent": 5,
+    "kind": "short",
+    "arrival_s": 39.267277659650404,
+    "lengths": [
+      2048,
+      2560,
+      3072
+    ],
+    "predict": 64,
+    "tool_delay": 1
+  },
+  {
+    "agent": 6,
+    "kind": "long",
+    "arrival_s": 43.13694656767242,
+    "lengths": [
+      8192,
+      9216,
+      10240
+    ],
+    "predict": 64,
+    "tool_delay": 1
+  },
+  {
+    "agent": 7,
+    "kind": "long",
+    "arrival_s": 55.1691407740457,
+    "lengths": [
+      8192,
+      9216,
+      10240
+    ],
+    "predict": 512,
+    "tool_delay": 1
+  },
+  {
+    "agent": 8,
+    "kind": "short",
+    "arrival_s": 57.81927552711346,
+    "lengths": [
+      2048,
+      2560,
+      3072
+    ],
+    "predict": 512,
+    "tool_delay": 1
+  },
+  {
+    "agent": 9,
+    "kind": "short",
+    "arrival_s": 58.645493248668714,
+    "lengths": [
+      2048,
+      2560,
+      3072
+    ],
+    "predict": 512,
+    "tool_delay": 1
+  },
+  {
+    "agent": 10,
+    "kind": "medium",
+    "arrival_s": 60.643008606832545,
+    "lengths": [
+      4096,
+      4608,
+      5120
+    ],
+    "predict": 64,
+    "tool_delay": 1
+  },
+  {
+    "agent": 11,
+    "kind": "long",
+    "arrival_s": 62.31836033479204,
+    "lengths": [
+      8192,
+      9216,
+      10240
+    ],
+    "predict": 64,
+    "tool_delay": 1
+  }
+]

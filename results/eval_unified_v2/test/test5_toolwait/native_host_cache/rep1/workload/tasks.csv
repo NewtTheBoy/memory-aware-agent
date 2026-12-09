@@ -1,0 +1,13 @@
+agent,kind,status,steps_completed,arrival_t_s,admitted_t_s,finish_t_s,latency_s,admission_wait_s,execution_s,tool_wait_s,suspensions,resumes,suspended_s,peak_reserved,final_slot,final_reserved,checkpoint,failure
+0,short,failed,0,0.0,0.0011086449994763825,15.112907939999786,15.112907939999786,0.0011086449994763825,15.11179929500031,0.0,0,0,0.0,0,,0,,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}"
+1,long,failed,1,0.5575412316514804,0.5583270879997144,15.115196934999403,14.557655703347923,0.0007858563482340264,14.556869846999689,10.0,0,0,0.0,0,,0,,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}"
+2,medium,failed,0,3.756100706920091,3.757043859000987,15.11322855400067,11.35712784708058,0.0009431520808962368,11.356184694999683,0.0,0,0,0.0,0,,0,,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}"
+3,medium,failed,0,5.9124260547253895,5.91564839000057,15.113884927999607,9.201458873274216,0.0032223352751801215,9.198236537999037,0.0,0,0,0.0,0,,0,,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}"
+4,long,failed,0,6.456912999829074,6.458117418000256,15.114096527000584,8.65718352717151,0.001204418171182553,8.655979109000327,0.0,0,0,0.0,0,,0,,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}"
+5,long,failed,0,8.090087766567319,8.091810436999367,15.114325559999997,7.024237793432679,0.0017226704320485453,7.02251512300063,0.0,0,0,0.0,0,,0,,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}"
+6,short,failed,0,12.573114659656483,12.578429803999825,15.114847283000927,2.541732623344444,0.005315144343342126,2.536417479001102,0.0,0,0,0.0,0,,0,,"{'code': 500, 'message': 'Context size has been exceeded.', 'type': 'server_error'}"
+7,short,aborted,0,18.006696646975875,,18.010425722000946,0.003729075025070472,,,0.0,0,0,0.0,0,,0,,Ambiguous native request: server_error
+8,medium,aborted,0,21.650052912594095,,21.651732733000244,0.001679820406149446,,,0.0,0,0,0.0,0,,0,,Ambiguous native request: server_error
+9,long,aborted,0,23.113849272979014,,23.116441913000017,0.002592640021003234,,,0.0,0,0,0.0,0,,0,,Ambiguous native request: server_error
+10,medium,aborted,0,23.791009131803133,,23.79241881100097,0.0014096791978381873,,,0.0,0,0,0.0,0,,0,,Ambiguous native request: server_error
+11,short,aborted,0,33.339801067142034,,33.35031749600057,0.010516428858537097,,,0.0,0,0,0.0,0,,0,,Ambiguous native request: server_error
