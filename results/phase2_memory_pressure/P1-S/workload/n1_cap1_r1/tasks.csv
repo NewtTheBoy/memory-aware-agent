@@ -1,0 +1,2 @@
+agent,kind,status,steps_completed,latency_s,admission_wait_s,execution_s,admitted_t_s,finish_t_s,tool_wait_s
+0,short,ok,3,14.458926697989227,0.0007372330001089722,14.458189464989118,0.0007372330001089722,14.458926697989227,2.0021562070032815

@@ -1,0 +1,16 @@
+{
+  "config": "P1-M32",
+  "agents": 12,
+  "external_mib": 3072,
+  "pool": 32768,
+  "status": "ok",
+  "startup_s": 3.0160372679965803,
+  "consumer_ready": {
+    "event": "ready",
+    "wall_time": 1796437542.7515912,
+    "allocated_mib": 3072,
+    "allocation_s": 1.3675260409945622
+  },
+  "workload_start_wall": 1796437544.8006659,
+  "workload_end_wall": 1796437580.6870306
+}

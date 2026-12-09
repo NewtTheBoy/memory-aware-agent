@@ -1,0 +1,10 @@
+{
+  "config": "P0-M32",
+  "agents": 12,
+  "external_mib": 0,
+  "pool": 32768,
+  "status": "ok",
+  "startup_s": 7.548785308012157,
+  "workload_start_wall": 1796437490.2194657,
+  "workload_end_wall": 1796437526.556976
+}

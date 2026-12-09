@@ -1,0 +1,30 @@
+{
+  "repeats": 1,
+  "server": {
+    "pool": 32768,
+    "slots": 16,
+    "per_slot": 8192,
+    "port": 8080
+  },
+  "workload": {
+    "agents": 4,
+    "inflight": 16,
+    "lengths": [
+      4096,
+      4608,
+      5120
+    ],
+    "predict": 64,
+    "tool_delay": 0,
+    "seed": 42,
+    "sample_interval": 0.1
+  },
+  "configs": [
+    {
+      "id": "G1",
+      "host_cache": 0,
+      "cap": 1,
+      "idle_saving": false
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080",
+  "repo": "/home/newttheboy/projects/memory-aware-agent/coding-repos/click",
+  "agents": [
+    12
+  ],
+  "active_limits": [
+    6
+  ],
+  "lengths": [
+    4096,
+    4608,
+    5120
+  ],
+  "slots": 16,
+  "pool": 32768,
+  "inflight": 16,
+  "warmup_predict": 8,
+  "predict": 64,
+  "tool_delay": 1.0,
+  "sample_interval": 0.1,
+  "repeats": 1,
+  "seed": 42,
+  "long_lengths": null,
+  "token_budget": null,
+  "stream": true,
+  "server_log": "/home/newttheboy/projects/memory-aware-agent/results/phase2_memory_pressure_32k/P2-M32/server.log",
+  "server_pid": 401329,
+  "host_cache_mib": 0,
+  "out": "/home/newttheboy/projects/memory-aware-agent/results/phase2_memory_pressure_32k/P2-M32/workload",
+  "max_initial_pairwise_lcp_tokens": 3,
+  "pool_note": "user-supplied; verify actual KV cells in startup log",
+  "workload": "controlled source-token trace; fixed tool delay; no generated-output feedback or correctness claim",
+  "policy": "FIFO lifecycle admission; no slot pinning; same request-level FIFO workers; all tasks arrive together",
+  "metric_notes": "cache_n includes any runtime-reported reuse; host/GPU split not inferred. Unattributed time includes server queue, transport and other overhead; not exact server queue. GPU utilization is sampled, not compute saturation. Host RSS is total process RSS, not cache-only. Host cache label and pool are not independently validated. Restart for every host-cache trial; warmup may leave a small host entry."
+}

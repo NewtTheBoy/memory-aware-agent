@@ -1,0 +1,13 @@
+observed_end_mono_s,estimated_start_mono_s,duration_ms,log_line,inside_probe_span,probe_chunks_in_window,max_overlapping_gap_ms
+62916.804666345,62916.608806345,195.86,0.08.874.479 I srv  get_availabl: prompt cache update took 195.86 ms,True,0,648.6222080056905
+62918.283658878,62917.978448878,305.21,0.10.354.099 I srv  get_availabl: prompt cache update took 305.21 ms,True,0,327.0943969982909
+62918.61836208,62918.40699208,211.37,0.10.687.786 I srv  get_availabl: prompt cache update took 211.37 ms,True,0,232.9693749998114
+62918.942598054,62918.735608054005,206.99,0.11.014.226 I srv  get_availabl: prompt cache update took 206.99 ms,True,0,228.96645299624652
+62919.297495194,62919.078625194,218.87,0.11.360.646 I srv  get_availabl: prompt cache update took 218.87 ms,True,0,239.8499190021539
+62919.683260628,62919.422760628004,260.5,0.11.750.759 I srv  get_availabl: prompt cache update took 260.50 ms,True,0,282.5574839953333
+62920.038057121,62919.807677120996,230.38,0.12.109.279 I srv  get_availabl: prompt cache update took 230.38 ms,True,0,262.80350599699887
+62920.413547123,62920.186017123,227.53,0.12.480.105 I srv  get_availabl: prompt cache update took 227.53 ms,True,0,246.751224003674
+62920.758249703,62920.537919703005,220.33,0.12.829.563 I srv  get_availabl: prompt cache update took 220.33 ms,True,0,241.04566700407304
+62921.113465445,62920.898985445,214.48,0.13.178.248 I srv  get_availabl: prompt cache update took 214.48 ms,True,0,235.43806499947095
+62921.479129267,62921.233839267,245.29,0.13.547.729 I srv  get_availabl: prompt cache update took 245.29 ms,True,0,267.20216700050514
+62921.834548321,62921.616518320996,218.03,0.13.902.961 I srv  get_availabl: prompt cache update took 218.03 ms,True,0,239.37780899723293

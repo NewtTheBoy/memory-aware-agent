@@ -1,0 +1,16 @@
+{
+  "config": "P2-M",
+  "agents": 12,
+  "external_mib": 4096,
+  "pool": 65536,
+  "status": "ok",
+  "startup_s": 3.017727972008288,
+  "consumer_ready": {
+    "event": "ready",
+    "wall_time": 1796431896.2770348,
+    "allocated_mib": 4096,
+    "allocation_s": 1.2967477859929204
+  },
+  "workload_start_wall": 1796431898.4173675,
+  "workload_end_wall": 1796432006.6751518
+}

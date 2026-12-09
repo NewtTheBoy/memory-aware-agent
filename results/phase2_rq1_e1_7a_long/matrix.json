@@ -1,0 +1,48 @@
+{
+  "repeats": 1,
+  "server": {
+    "pool": 98304,
+    "slots": 16,
+    "per_slot": 24576,
+    "port": 8080
+  },
+  "workload": {
+    "agents": 16,
+    "inflight": 16,
+    "lengths": [
+      16384,
+      18432,
+      20480
+    ],
+    "predict": 64,
+    "tool_delay": 1,
+    "seed": 42,
+    "sample_interval": 0.1
+  },
+  "configs": [
+    {
+      "id": "L2",
+      "host_cache": 0,
+      "cap": 2,
+      "idle_saving": false
+    },
+    {
+      "id": "L3",
+      "host_cache": 0,
+      "cap": 3,
+      "idle_saving": false
+    },
+    {
+      "id": "L4",
+      "host_cache": 0,
+      "cap": 4,
+      "idle_saving": false
+    },
+    {
+      "id": "L5",
+      "host_cache": 0,
+      "cap": 5,
+      "idle_saving": false
+    }
+  ]
+}

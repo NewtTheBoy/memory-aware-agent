@@ -1,0 +1,10 @@
+{
+  "config": "P0-S",
+  "agents": 1,
+  "external_mib": 0,
+  "pool": 65536,
+  "status": "ok",
+  "startup_s": 8.063034609003807,
+  "workload_start_wall": 1796431663.1403205,
+  "workload_end_wall": 1796431669.893856
+}

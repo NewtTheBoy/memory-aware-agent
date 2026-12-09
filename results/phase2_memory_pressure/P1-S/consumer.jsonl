@@ -1,0 +1,11 @@
+{"event": "ready", "wall_time": 1796431685.3007731, "allocated_mib": 3072, "allocation_s": 1.4341202219948173}
+{"event": "access", "wall_time": 1796431686.4213815, "access_ms": 118.08381100127008}
+{"event": "access", "wall_time": 1796431687.4414246, "access_ms": 19.54605898936279}
+{"event": "access", "wall_time": 1796431690.6581469, "access_ms": 1467.2007169865537}
+{"event": "access", "wall_time": 1796431693.051259, "access_ms": 1392.910730006406}
+{"event": "access", "wall_time": 1796431695.3289483, "access_ms": 1277.4889600113966}
+{"event": "access", "wall_time": 1796431696.353296, "access_ms": 24.172511999495327}
+{"event": "access", "wall_time": 1796431697.7321186, "access_ms": 378.661723996629}
+{"event": "access", "wall_time": 1796431700.0134337, "access_ms": 1281.0408849909436}
+{"event": "access", "wall_time": 1796431702.3364537, "access_ms": 1322.8777830081526}
+{"event": "access", "wall_time": 1796431704.5781913, "access_ms": 1241.606411000248}

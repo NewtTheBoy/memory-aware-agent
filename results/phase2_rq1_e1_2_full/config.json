@@ -1,0 +1,32 @@
+{
+  "url": "http://127.0.0.1:8080",
+  "repo": "coding-repos/click",
+  "agents": [
+    1,
+    2,
+    4,
+    8,
+    12,
+    13,
+    16,
+    24,
+    32
+  ],
+  "lengths": [
+    4096,
+    4608,
+    5120
+  ],
+  "slots": 16,
+  "pool": 65536,
+  "inflight": 16,
+  "predict": 64,
+  "tool_delay": 1.0,
+  "sample_interval": 0.25,
+  "repeats": 1,
+  "seed": 42,
+  "out": "results/phase2_rq1_e1_2_full",
+  "max_initial_pairwise_lcp_tokens": 3,
+  "pool_note": "user-supplied; verify actual KV cells in startup log",
+  "workload": "controlled source-token trace; fixed tool delay; no generated-output feedback or correctness claim"
+}
