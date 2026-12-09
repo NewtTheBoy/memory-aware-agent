@@ -24,3 +24,38 @@ tmp/
 
 # Large exploratory dataset
 ShareGPT_V3_unfiltered_cleaned_split.json
+# Additional Python environments
+.venv-*/
+
+# KV cache and checkpoint files
+slot-cache/
+*.bin
+*.ckpt
+*.safetensors
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Build and temporary files
+*.tmp
+.DS_Store
+
+# Additional Python environments
+.venv-*/
+
+# KV cache and checkpoint files
+slot-cache/
+*.bin
+*.ckpt
+*.safetensors
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Build and temporary files
+*.tmp
+.DS_Store

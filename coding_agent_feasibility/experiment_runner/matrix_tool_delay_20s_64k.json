@@ -1,0 +1,30 @@
+{
+  "repeats": 1,
+  "server": {
+    "pool": 65536,
+    "slots": 16,
+    "per_slot": 8192,
+    "port": 8080
+  },
+  "workload": {
+    "agents": 32,
+    "inflight": 16,
+    "lengths": [
+      4096,
+      4608,
+      5120
+    ],
+    "predict": 64,
+    "tool_delay": 20,
+    "seed": 42,
+    "sample_interval": 0.1
+  },
+  "configs": [
+    {
+      "id": "T20s_C12_64K",
+      "host_cache": 0,
+      "cap": 12,
+      "idle_saving": false
+    }
+  ]
+}

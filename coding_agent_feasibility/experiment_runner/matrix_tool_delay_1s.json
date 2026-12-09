@@ -1,0 +1,42 @@
+{
+  "repeats": 1,
+  "server": {
+    "pool": 32768,
+    "slots": 16,
+    "per_slot": 8192,
+    "port": 8080
+  },
+  "workload": {
+    "agents": 32,
+    "inflight": 16,
+    "lengths": [
+      4096,
+      4608,
+      5120
+    ],
+    "predict": 64,
+    "tool_delay": 1,
+    "seed": 42,
+    "sample_interval": 0.1
+  },
+  "configs": [
+    {
+      "id": "T1s_C2",
+      "host_cache": 0,
+      "cap": 2,
+      "idle_saving": false
+    },
+    {
+      "id": "T1s_C4",
+      "host_cache": 0,
+      "cap": 4,
+      "idle_saving": false
+    },
+    {
+      "id": "T1s_C6",
+      "host_cache": 0,
+      "cap": 6,
+      "idle_saving": false
+    }
+  ]
+}
